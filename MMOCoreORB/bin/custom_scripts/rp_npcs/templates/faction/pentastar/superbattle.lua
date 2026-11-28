@@ -1,5 +1,5 @@
 npc_template = {
-	name = "BW Battle Droid (Pentastar)",
+	name = "B2 Battle Droid (Pentastar)",
 
     baseTemplates = {
         "super_battle_droid",
