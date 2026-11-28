@@ -8,6 +8,7 @@ rpg_shop_general = {
 			minItems = 1,
 			items = {
 				{template = "object/weapon/roleplay/ranged/pistol/crusader_mxii_pistol.iff", cost = 14000, max = 2, chance = 100, overridePrice = true },
+				{template = "object/weapon/roleplay/ranged/pistol/westar35_pistol.iff", cost = 14000, max = 2, chance = 100, overridePrice = true },
 				{template = "object/weapon/roleplay/ranged/pistol/westar34_blaster_pistol.iff", cost = 28000, max = 2, chance = 100, overridePrice = true },
 				{template = "object/weapon/roleplay/ranged/carbine/crusader_mxiii_carbine.iff", cost = 14000, max = 2, chance = 100, overridePrice = true },
 				{template = "object/weapon/roleplay/ranged/rifle/crusader_mxiv_rifle.iff", cost = 14000, max = 2, chance = 100, overridePrice = true },
