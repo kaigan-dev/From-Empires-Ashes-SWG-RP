@@ -215,3 +215,11 @@ object_tangible_tcg_series6_shared_wearable_guise_of_ice = SharedTangibleObjectT
 	clientTemplateFileName = "object/tangible/tcg/series6/shared_wearable_guise_of_ice.iff"
 }
 ObjectTemplates:addClientTemplate(object_tangible_tcg_series6_shared_wearable_guise_of_ice, "object/tangible/tcg/series6/shared_wearable_guise_of_ice.iff")
+
+
+object_tangible_tcg_series6_shared_wearable_greedos_outfit_over = SharedTangibleObjectTemplate:new {
+	clientTemplateFileName = "object/tangible/tcg/series6/shared_wearable_greedos_outfit_over.iff"
+}
+ObjectTemplates:addClientTemplate(object_tangible_tcg_series6_shared_wearable_greedos_outfit_over, "object/tangible/tcg/series6/shared_wearable_greedos_outfit_over.iff")
+
+--********************************************

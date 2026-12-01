@@ -474,3 +474,31 @@ object_tangible_tcg_series1_shared_wearable_snow_jacket = SharedTangibleObjectTe
 	clientTemplateFileName = "object/tangible/tcg/series1/shared_wearable_snow_jacket.iff"
 }
 ObjectTemplates:addClientTemplate(object_tangible_tcg_series1_shared_wearable_snow_jacket, "object/tangible/tcg/series1/shared_wearable_snow_jacket.iff")
+
+
+
+
+
+
+
+
+object_tangible_tcg_series1_shared_wearable_arc170_flightsuit_over = SharedTangibleObjectTemplate:new {
+	clientTemplateFileName = "object/tangible/tcg/series1/shared_wearable_arc170_flightsuit_over.iff"
+}
+ObjectTemplates:addClientTemplate(object_tangible_tcg_series1_shared_wearable_arc170_flightsuit_over, "object/tangible/tcg/series1/shared_wearable_arc170_flightsuit_over.iff")
+
+
+
+
+object_tangible_tcg_series1_shared_wearable_imperial_flightsuit_over = SharedTangibleObjectTemplate:new {
+	clientTemplateFileName = "object/tangible/tcg/series1/shared_wearable_imperial_flightsuit_over.iff"
+}
+ObjectTemplates:addClientTemplate(object_tangible_tcg_series1_shared_wearable_imperial_flightsuit_over, "object/tangible/tcg/series1/shared_wearable_imperial_flightsuit_over.iff")
+
+
+
+object_tangible_tcg_series1_shared_wearable_orange_flightsuit_over = SharedTangibleObjectTemplate:new {
+	clientTemplateFileName = "object/tangible/tcg/series1/shared_wearable_orange_flightsuit_over.iff"
+}
+ObjectTemplates:addClientTemplate(object_tangible_tcg_series1_shared_wearable_orange_flightsuit_over, "object/tangible/tcg/series1/shared_wearable_orange_flightsuit_over.iff")
+
