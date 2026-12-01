@@ -28,4 +28,5 @@ content = {
 	{"object/tangible/wearables/hood/shared_hood_kubaz_s01.iff",},
 	{"object/tangible/wearables/hood/shared_hood_robe_s01_over.iff",},
 	{"object/tangible/wearables/hat/shared_hat_fedora_s02.iff", },
+	{"object/tangible/wearables/hood/shared_hood_kubaz_s01_over.iff",},
 }
