@@ -483,22 +483,22 @@ ObjectTemplates:addClientTemplate(object_tangible_tcg_series1_shared_wearable_sn
 
 
 object_tangible_tcg_series1_shared_wearable_arc170_flightsuit_over = SharedTangibleObjectTemplate:new {
-	clientTemplateFileName = "object/tangible/tcg/series1/shared_wearable_arc170_flightsuit_over.iff"
+	clientTemplateFileName = "object/tangible/wearables/bodysuit/shared_wearable_arc170_flightsuit_over.iff"
 }
-ObjectTemplates:addClientTemplate(object_tangible_tcg_series1_shared_wearable_arc170_flightsuit_over, "object/tangible/tcg/series1/shared_wearable_arc170_flightsuit_over.iff")
+ObjectTemplates:addClientTemplate(object_tangible_tcg_series1_shared_wearable_arc170_flightsuit_over, "object/tangible/wearables/bodysuit/shared_wearable_arc170_flightsuit_over.iff")
 
 
 
 
 object_tangible_tcg_series1_shared_wearable_imperial_flightsuit_over = SharedTangibleObjectTemplate:new {
-	clientTemplateFileName = "object/tangible/tcg/series1/shared_wearable_imperial_flightsuit_over.iff"
+	clientTemplateFileName = "object/tangible/wearables/bodysuit/shared_wearable_imperial_flightsuit_over.iff"
 }
-ObjectTemplates:addClientTemplate(object_tangible_tcg_series1_shared_wearable_imperial_flightsuit_over, "object/tangible/tcg/series1/shared_wearable_imperial_flightsuit_over.iff")
+ObjectTemplates:addClientTemplate(object_tangible_tcg_series1_shared_wearable_imperial_flightsuit_over, "object/tangible/wearables/bodysuit/shared_wearable_imperial_flightsuit_over.iff")
 
 
 
 object_tangible_tcg_series1_shared_wearable_orange_flightsuit_over = SharedTangibleObjectTemplate:new {
-	clientTemplateFileName = "object/tangible/tcg/series1/shared_wearable_orange_flightsuit_over.iff"
+	clientTemplateFileName = "object/tangible/wearables/bodysuit/shared_wearable_orange_flightsuit_over.iff"
 }
-ObjectTemplates:addClientTemplate(object_tangible_tcg_series1_shared_wearable_orange_flightsuit_over, "object/tangible/tcg/series1/shared_wearable_orange_flightsuit_over.iff")
+ObjectTemplates:addClientTemplate(object_tangible_tcg_series1_shared_wearable_orange_flightsuit_over, "object/tangible/wearables/bodysuit/shared_wearable_orange_flightsuit_over.iff")
 

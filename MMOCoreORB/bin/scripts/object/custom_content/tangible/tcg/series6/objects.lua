@@ -218,8 +218,8 @@ ObjectTemplates:addClientTemplate(object_tangible_tcg_series6_shared_wearable_gu
 
 
 object_tangible_tcg_series6_shared_wearable_greedos_outfit_over = SharedTangibleObjectTemplate:new {
-	clientTemplateFileName = "object/tangible/tcg/series6/shared_wearable_greedos_outfit_over.iff"
+	clientTemplateFileName = "object/tangible/wearables/bodysuit/shared_wearable_greedos_outfit_over.iff"
 }
-ObjectTemplates:addClientTemplate(object_tangible_tcg_series6_shared_wearable_greedos_outfit_over, "object/tangible/tcg/series6/shared_wearable_greedos_outfit_over.iff")
-
+--ObjectTemplates:addClientTemplate(object_tangible_tcg_series6_shared_wearable_greedos_outfit_over, "object/tangible/tcg/series6/shared_wearable_greedos_outfit_over.iff")
+ObjectTemplates:addClientTemplate(object_tangible_tcg_series6_shared_wearable_greedos_outfit_over, "object/tangible/wearables/bodysuit/shared_wearable_greedos_outfit_over.iff")
 --********************************************
