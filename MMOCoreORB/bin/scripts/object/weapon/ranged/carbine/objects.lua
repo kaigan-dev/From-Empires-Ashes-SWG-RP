@@ -879,3 +879,9 @@ object_weapon_ranged_carbine_shared_carbine_rotary = SharedWeaponObjectTemplate:
 }
 
 ObjectTemplates:addClientTemplate(object_weapon_ranged_carbine_shared_carbine_rotary, "object/weapon/ranged/carbine/shared_carbine_rotary.iff")
+--***************************************************************************************************************************************************
+object_weapon_ranged_carbine_shared_carbine_galaar15 = SharedWeaponObjectTemplate:new {
+	clientTemplateFileName = "object/weapon/ranged/carbine/shared_carbine_galaar15.iff"
+}
+
+ObjectTemplates:addClientTemplate(object_weapon_ranged_carbine_shared_carbine_galaar15, "object/weapon/ranged/carbine/shared_carbine_galaar15.iff")
