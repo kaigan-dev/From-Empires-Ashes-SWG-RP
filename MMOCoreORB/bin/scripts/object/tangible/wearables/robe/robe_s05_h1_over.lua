@@ -96,4 +96,4 @@ object_tangible_wearables_robe_robe_s05_h1_over = object_tangible_wearables_robe
 	experimentalCombineType = {0, 0, 4, 4},
 }
 
-ObjectTemplates:addTemplate(object_tangible_wearables_robe_robe_s05_h1_over, "object/tangible/wearables/robe/robe_s05_h1.iff_over")
+ObjectTemplates:addTemplate(object_tangible_wearables_robe_robe_s05_h1_over, "object/tangible/wearables/robe/robe_s05_h1_over.iff")
