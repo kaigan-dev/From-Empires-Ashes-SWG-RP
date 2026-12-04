@@ -54,8 +54,10 @@ public:
 								if (object == nullptr) {
 									targetCreature = creature;
 								}
-						if (object->isCreatureObject())
+						if (object->isCreatureObject()) {
 							targetCreature = object->asCreatureObject();
+							rollOtherFlag = true;
+						}
 						else
 							targetCreature = creature;
 					} else
@@ -71,8 +73,7 @@ public:
 					if (object == nullptr) {
 						//creature->sendSystemMessage("DEBUG: Your target is null though.");
 						targetCreature = creature;
-					}
-					if (object->isCreatureObject()) {
+					} else if (object->isCreatureObject()) {
 						//creature->sendSystemMessage("DEBUG: Your target is a creature.");
 						for (int i = 0; i < ghost->getActivePetsSize(); ++i) {
 							pet = ghost->getActivePet(i);
@@ -84,11 +85,14 @@ public:
 								targetCreature = creature;
 							}
 						}
-					}
-					else {
+					} else {
 						targetCreature = creature;
 					}
 				}
+			}
+
+			if(rollOtherFlag == false) {
+				targetCreature = creature;
 			}
 			
 
@@ -160,10 +164,11 @@ public:
 						creature->sendSystemMessage("ERROR: Attempted to roll die for " + command + " and failed.");
 					} else
 						if(adminLevelCheck > 0) {
-							BorrieRPG::BroadcastRoll(targetCreature, Result);
-						} else {
 							BorrieRPG::BroadcastRoll(creature, targetCreature, Result);
-						}						
+						} else {
+							BorrieRPG::BroadcastRoll(targetCreature, Result);
+							
+						}				
 				} else {
 					throw Exception();
 				}
