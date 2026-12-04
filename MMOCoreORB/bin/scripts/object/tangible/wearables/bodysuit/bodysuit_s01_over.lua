@@ -96,4 +96,4 @@ object_tangible_wearables_bodysuit_bodysuit_s01_over = object_tangible_wearables
 	experimentalCombineType = {0, 0, 4, 4, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1},
 }
 
-ObjectTemplates:addTemplate(object_tangible_wearables_bodysuit_bodysuit_s01_over, "object/tangible/wearables/bodysuit/bodysuit_s01.iff_over")
+ObjectTemplates:addTemplate(object_tangible_wearables_bodysuit_bodysuit_s01_over, "object/tangible/wearables/bodysuit/bodysuit_s01_over.iff")
