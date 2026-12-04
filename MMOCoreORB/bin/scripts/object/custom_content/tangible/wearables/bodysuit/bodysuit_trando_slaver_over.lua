@@ -1,0 +1,5 @@
+
+object_tangible_wearables_bodysuit_bodysuit_trando_slaver_over = object_tangible_wearables_bodysuit_shared_bodysuit_trando_slaver_over:new {
+
+}
+ObjectTemplates:addTemplate(object_tangible_wearables_bodysuit_bodysuit_trando_slaver_over, "object/tangible/wearables/bodysuit/bodysuit_trando_slaver_over.iff")
