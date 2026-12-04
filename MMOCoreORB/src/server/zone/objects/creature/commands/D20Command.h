@@ -54,8 +54,10 @@ public:
 								if (object == nullptr) {
 									targetCreature = creature;
 								}
-						if (object->isCreatureObject())
+						if (object->isCreatureObject()) {
 							targetCreature = object->asCreatureObject();
+							rollOtherFlag = true;
+						}
 						else
 							targetCreature = creature;
 					} else
@@ -84,11 +86,14 @@ public:
 								targetCreature = creature;
 							}
 						}
-					}
-					else {
+					} else {
 						targetCreature = creature;
 					}
 				}
+			}
+
+			if(rollOtherFlag == fale) {
+				targetCreature = creature;
 			}
 			
 
@@ -161,12 +166,9 @@ public:
 					} else
 						if(adminLevelCheck > 0) {
 							BorrieRPG::BroadcastRoll(targetCreature, Result);
-						} else if (rollOtherFlag == true) {
+						} else {
 							BorrieRPG::BroadcastRoll(creature, targetCreature, Result);
-						}
-						else {
-							BorrieRPG::BroadcastRoll(creature, Result);
-						}					
+						}				
 				} else {
 					throw Exception();
 				}
