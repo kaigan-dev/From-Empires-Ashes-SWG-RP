@@ -66,3 +66,6 @@ includeFile("custom_content/tangible/tcg/series1/wearable_imperial_flightsuit.lu
 includeFile("custom_content/tangible/tcg/series1/wearable_naboo_jacket.lua")
 includeFile("custom_content/tangible/tcg/series1/wearable_orange_flightsuit.lua")
 includeFile("custom_content/tangible/tcg/series1/wearable_snow_jacket.lua")
+includeFile("custom_content/tangible/tcg/series1/wearable_arc170_flightsuit_over.lua")
+includeFile("custom_content/tangible/tcg/series1/wearable_imperial_flightsuit_over.lua")
+includeFile("custom_content/tangible/tcg/series1/wearable_orange_flightsuit_over.lua")

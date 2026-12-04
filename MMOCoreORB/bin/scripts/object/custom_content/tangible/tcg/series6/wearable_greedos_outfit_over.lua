@@ -1,0 +1,5 @@
+
+object_tangible_tcg_series6_wearable_greedos_outfit_over = object_tangible_tcg_series6_shared_wearable_greedos_outfit_over:new {
+
+}
+ObjectTemplates:addTemplate(object_tangible_tcg_series6_wearable_greedos_outfit_over, "object/tangible/tcg/series6/wearable_greedos_outfit_over.iff")

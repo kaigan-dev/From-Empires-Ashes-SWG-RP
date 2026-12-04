@@ -1046,118 +1046,12 @@ ObjectTemplates:addClientTemplate(object_tangible_wearables_robe_shared_robe_s04
 
 object_tangible_wearables_robe_shared_robe_s05 = SharedTangibleObjectTemplate:new {
 	clientTemplateFileName = "object/tangible/wearables/robe/shared_robe_s05.iff"
-	--Data below here is deprecated and loaded from the tres, keeping for easy lookups
---[[
-	appearanceFilename = "appearance/robe_s05_h0_f.sat",
-	arrangementDescriptorFilename = "abstract/slot/arrangement/wearables/cloak.iff",
-
-	certificationsRequired = {},
-	clearFloraRadius = 0,
-	clientDataFile = "",
-	clientGameObjectType = 16777221,
-	collisionActionBlockFlags = 0,
-	collisionActionFlags = 51,
-	collisionActionPassFlags = 1,
-	collisionMaterialBlockFlags = 0,
-	collisionMaterialFlags = 1,
-	collisionMaterialPassFlags = 0,
-	containerType = 0,
-	containerVolumeLimit = 1,
-	customizationVariableMapping = {},
-
-	detailedDescription = "@wearables_detail:robe_s05",
-
-	gameObjectType = 16777221,
-
-	locationReservationRadius = 0,
-	lookAtText = "@wearables_lookat:robe_s05",
-
-	noBuildRadius = 0,
-
-	objectName = "@wearables_name:robe_s05",
-	onlyVisibleInTools = 0,
-
-	paletteColorCustomizationVariables = {},
-	portalLayoutFilename = "",
-
-	rangedIntCustomizationVariables = {},
-
-	scale = 1,
-	scaleThresholdBeforeExtentTest = 0.5,
-	sendToClient = 1,
-	slotDescriptorFilename = "abstract/slot/descriptor/tangible.iff",
-	snapToTerrain = 1,
-	socketDestinations = {},
-	structureFootprintFileName = "",
-	surfaceType = 0,
-
-	targetable = 1,
-	totalCellNumber = 0,
-
-	useStructureFootprintOutline = 0,
-
-	clientObjectCRC = 1453209817,
-	derivedFromTemplates = {"object/object/base/shared_base_object.iff", "object/tangible/base/shared_tangible_base.iff", "object/tangible/base/shared_tangible_craftable.iff", "object/tangible/wearables/base/shared_wearables_base.iff", "object/tangible/wearables/base/shared_base_cloak.iff"}
-]]
 }
 
 ObjectTemplates:addClientTemplate(object_tangible_wearables_robe_shared_robe_s05, "object/tangible/wearables/robe/shared_robe_s05.iff")
 
 object_tangible_wearables_robe_shared_robe_s05_h1 = SharedTangibleObjectTemplate:new {
 	clientTemplateFileName = "object/tangible/wearables/robe/shared_robe_s05_h1.iff"
-	--Data below here is deprecated and loaded from the tres, keeping for easy lookups
---[[
-	appearanceFilename = "appearance/robe_s05_h1_m.sat",
-	arrangementDescriptorFilename = "abstract/slot/arrangement/wearables/cloak_hooded.iff",
-
-	certificationsRequired = {},
-	clearFloraRadius = 0,
-	clientDataFile = "",
-	clientGameObjectType = 16777221,
-	collisionActionBlockFlags = 0,
-	collisionActionFlags = 51,
-	collisionActionPassFlags = 1,
-	collisionMaterialBlockFlags = 0,
-	collisionMaterialFlags = 1,
-	collisionMaterialPassFlags = 0,
-	containerType = 0,
-	containerVolumeLimit = 1,
-	customizationVariableMapping = {},
-
-	detailedDescription = "@wearables_detail:robe_s05",
-
-	gameObjectType = 16777221,
-
-	locationReservationRadius = 0,
-	lookAtText = "@wearables_lookat:robe_s05",
-
-	noBuildRadius = 0,
-
-	objectName = "@wearables_name:robe_s05b",
-	onlyVisibleInTools = 0,
-
-	paletteColorCustomizationVariables = {},
-	portalLayoutFilename = "",
-
-	rangedIntCustomizationVariables = {},
-
-	scale = 1,
-	scaleThresholdBeforeExtentTest = 0.5,
-	sendToClient = 1,
-	slotDescriptorFilename = "abstract/slot/descriptor/tangible.iff",
-	snapToTerrain = 1,
-	socketDestinations = {},
-	structureFootprintFileName = "",
-	surfaceType = 0,
-
-	targetable = 1,
-	totalCellNumber = 0,
-
-	useStructureFootprintOutline = 0,
-
-	clientObjectCRC = 956309254,
-	derivedFromTemplates = {"object/object/base/shared_base_object.iff", "object/tangible/base/shared_tangible_base.iff", "object/tangible/base/shared_tangible_craftable.iff", "object/tangible/wearables/base/shared_wearables_base.iff", "object/tangible/wearables/base/shared_base_cloak_hooded.iff"}
-]]
 }
 
 ObjectTemplates:addClientTemplate(object_tangible_wearables_robe_shared_robe_s05_h1, "object/tangible/wearables/robe/shared_robe_s05_h1.iff")
@@ -1478,3 +1372,11 @@ object_tangible_wearables_robe_shared_robe_jedi_light_s03_hue = SharedTangibleOb
 }
 ObjectTemplates:addClientTemplate(object_tangible_wearables_robe_shared_robe_jedi_light_s03_hue, "object/tangible/wearables/robe/shared_robe_jedi_light_s03_hue.iff")
 --**********************************************************************************************************************************************************************
+
+
+
+object_tangible_wearables_robe_shared_robe_s05_h1_over = SharedTangibleObjectTemplate:new {
+	clientTemplateFileName = "object/tangible/wearables/robe/shared_robe_s05_h1_over.iff"
+}
+
+ObjectTemplates:addClientTemplate(object_tangible_wearables_robe_shared_robe_s05_h1_over, "object/tangible/wearables/robe/shared_robe_s05_h1_over.iff")

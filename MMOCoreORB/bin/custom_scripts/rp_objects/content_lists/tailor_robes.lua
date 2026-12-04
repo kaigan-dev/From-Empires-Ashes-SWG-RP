@@ -31,4 +31,6 @@ content = {
 	{"object/tangible/wearables/robe/shared_robe_jedi_light_s03_hue.iff", },
 	{"object/tangible/wearables/robe/shared_robe_jedi_padawan.iff", },
 	{"object/tangible/tcg/series4/shared_wearable_chandrilan_dress.iff", },
+	{"object/tangible/wearables/robe/shared_robe_s05_h1_over.iff", },
+	{"object/tangible/wearables/robe/shared_exar_cultist_hood_up_over.iff", },
 }
