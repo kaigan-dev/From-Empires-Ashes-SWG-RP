@@ -161,9 +161,12 @@ public:
 					} else
 						if(adminLevelCheck > 0) {
 							BorrieRPG::BroadcastRoll(targetCreature, Result);
-						} else {
+						} else if (rollOtherFlag == true) {
 							BorrieRPG::BroadcastRoll(creature, targetCreature, Result);
-						}						
+						}
+						else {
+							BorrieRPG::BroadcastRoll(creature, Result);
+						}					
 				} else {
 					throw Exception();
 				}
