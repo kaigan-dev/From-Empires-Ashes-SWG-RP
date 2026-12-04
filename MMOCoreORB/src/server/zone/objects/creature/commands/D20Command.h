@@ -165,9 +165,12 @@ public:
 						creature->sendSystemMessage("ERROR: Attempted to roll die for " + command + " and failed.");
 					} else
 						if(adminLevelCheck > 0) {
-							BorrieRPG::BroadcastRoll(targetCreature, Result);
-						} else {
+							creature->sendSystemMessage("DEBUG: Line 168");
 							BorrieRPG::BroadcastRoll(creature, targetCreature, Result);
+						} else {
+							creature->sendSystemMessage("DEBUG: Line 171");
+							BorrieRPG::BroadcastRoll(targetCreature, Result);
+							
 						}				
 				} else {
 					throw Exception();
@@ -193,6 +196,7 @@ public:
 			creature->sendSystemMessage("Invalid arguments for D20 command. Help: /d20 help");
 		}
 
+		creature->sendSystemMessage("DEBUG: Unexpectedly reached the end?");
 		return SUCCESS;
 	}
 
