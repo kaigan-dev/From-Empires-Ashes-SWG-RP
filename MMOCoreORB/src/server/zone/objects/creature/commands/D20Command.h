@@ -92,7 +92,7 @@ public:
 				}
 			}
 
-			if(rollOtherFlag == fale) {
+			if(rollOtherFlag == false) {
 				targetCreature = creature;
 			}
 			
