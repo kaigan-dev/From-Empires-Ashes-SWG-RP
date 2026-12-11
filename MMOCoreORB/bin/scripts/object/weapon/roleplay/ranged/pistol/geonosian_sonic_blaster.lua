@@ -14,8 +14,8 @@ object_weapon_roleplay_ranged_pistol_geonosian_sonic_blaster = object_weapon_ran
 	armorPiercing = NONE,
 
 	--Damage (minDamage[d]maxDamage) i.e. (2d20)
-	minDamage = 1, --Amount of Die used in Damage
-	maxDamage = 3, --Type of Die used in Damage
+	minDamage = 2, --Amount of Die used in Damage
+	maxDamage = 2, --Type of Die used in Damage
 	bonusDamage = 3,
 	
 	noPowerAttack = true,

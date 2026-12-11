@@ -14,9 +14,9 @@ object_weapon_roleplay_ranged_carbine_rotary_carbine = object_weapon_ranged_carb
 	armorPiercing = NONE,
 
 	--Damage (minDamage[d]maxDamage) i.e. (2d20)
-	minDamage = 6, --Amount of Die used in Damage
-	maxDamage = 2, --Type of Die used in Damage
-	bonusDamage = 1,
+	minDamage = 2, --Amount of Die used in Damage
+	maxDamage = 5, --Type of Die used in Damage
+	bonusDamage = 3,
 
 	pointBlankRange = 16,
 	pointBlankAccuracy = 5,
@@ -30,7 +30,7 @@ object_weapon_roleplay_ranged_carbine_rotary_carbine = object_weapon_ranged_carb
 	lightsaberresist = 0,
 
 
-	rarity = "Rare",
+	rarity = "Legendary",
 
 	itemValue = 3000,
 
