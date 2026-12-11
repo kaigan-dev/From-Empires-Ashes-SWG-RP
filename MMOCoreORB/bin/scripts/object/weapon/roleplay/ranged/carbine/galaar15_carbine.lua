@@ -4,7 +4,7 @@
 object_weapon_roleplay_ranged_carbine_galaar15_carbine = object_weapon_ranged_carbine_shared_carbine_galaar15:new {
 
 	--[Info]
-	customName = "Galaar 15",
+	customName = "GALAAR-15 Carbine",
 
 	--[Stats]
 	attackType = RANGEDATTACK,
@@ -32,7 +32,7 @@ object_weapon_roleplay_ranged_carbine_galaar15_carbine = object_weapon_ranged_ca
 
 	rarity = "Legendary",
 
-	itemValue = 150,
+	itemValue = 20000,
 
 	maxAmmo = 10,
 	ammoType = "ammo_energy", 
