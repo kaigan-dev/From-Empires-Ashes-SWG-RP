@@ -20,6 +20,6 @@ object_tangible_wearables_armor_storm_commando_armor_storm_commando_bicep_l = ob
 	lightSaber = 0,
 	rarity = "Rare",
 	baseCost = 2500,
-}
+} 
 
 ObjectTemplates:addTemplate(object_tangible_wearables_armor_storm_commando_armor_storm_commando_bicep_l, "object/tangible/wearables/armor/storm_commando/armor_storm_commando_bicep_l.iff")
