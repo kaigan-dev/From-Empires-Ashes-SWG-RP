@@ -9,14 +9,16 @@ object_weapon_roleplay_ranged_carbine_rotary_carbine = object_weapon_ranged_carb
 	--[Stats]
 	attackType = RANGEDATTACK,
 
-	damageType = ENERGY,
+	damageType = COLD,
 
 	armorPiercing = NONE,
 
 	--Damage (minDamage[d]maxDamage) i.e. (2d20)
 	minDamage = 2, --Amount of Die used in Damage
 	maxDamage = 5, --Type of Die used in Damage
-	bonusDamage = 3,
+	bonusDamage = 1,
+	
+	noPowerAttack = true,
 
 	pointBlankRange = 16,
 	pointBlankAccuracy = 5,
@@ -30,9 +32,9 @@ object_weapon_roleplay_ranged_carbine_rotary_carbine = object_weapon_ranged_carb
 	lightsaberresist = 0,
 
 
-	rarity = "Legendary",
+	rarity = "Epic",
 
-	itemValue = 3000,
+	itemValue = 10000,
 
 	maxAmmo = 10,
 	ammoType = "ammo_energy", 
