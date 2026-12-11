@@ -8,7 +8,7 @@ object_tangible_wearables_armor_storm_commando_armor_storm_commando_chest_plate 
 	mindEncumbrance = 1,
 	maxCondition = 250,
 	rating = LIGHT,
-	rpskill = 4,
+	rpskill = 2,
 	kinetic = 3,
 	energy = 3,
 	electricity = 2,
@@ -22,4 +22,4 @@ object_tangible_wearables_armor_storm_commando_armor_storm_commando_chest_plate 
 	baseCost = 2500,
 }
 
-ObjectTemplates:addTemplate(object_tangible_wearables_armor_storm_commando_armor_storm_commando_chest_plate, "object/tangible/wearables/armor/storm_commando/armor_storm_commando_chest_plate.iff")
+ObjectTemplates:addTemplate(object_tangible_wearables_armor_storm_commando_armor_storm_commando_chest_plate, "object/tangible/wearables/armor/roleplay/storm_commando/armor_storm_commando_chest_plate.iff")
