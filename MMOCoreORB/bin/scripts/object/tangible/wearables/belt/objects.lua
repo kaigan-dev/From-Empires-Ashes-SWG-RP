@@ -1161,3 +1161,10 @@ object_tangible_wearables_belt_shared_belt_s20 = SharedTangibleObjectTemplate:ne
 }
 
 ObjectTemplates:addClientTemplate(object_tangible_wearables_belt_shared_belt_s20, "object/tangible/wearables/belt/shared_belt_s20.iff")
+
+
+
+object_tangible_wearables_belt_shared_storm_commando_belt = SharedTangibleObjectTemplate:new {
+	clientTemplateFileName = "object/tangible/wearables/armor/storm_commando/shared_armor_storm_commando_belt.iff"
+}
+ObjectTemplates:addClientTemplate(object_tangible_wearables_belt_shared_storm_commando_belt, "object/tangible/wearables/belt/shared_storm_commando_belt.iff")

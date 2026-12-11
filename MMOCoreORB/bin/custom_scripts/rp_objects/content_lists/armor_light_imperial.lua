@@ -30,4 +30,14 @@ content = {
 	{"object/tangible/wearables/armor/roleplay/scout_trooper/armor_scout_trooper_leggings_camo.iff", },
 	{"object/tangible/wearables/armor/roleplay/scout_trooper/armor_scout_trooper_gloves_camo.iff", },
 	{"object/tangible/wearables/armor/roleplay/scout_trooper/armor_scout_trooper_helmet_camo.iff", },
+
+		{"object/tangible/wearables/armor/roleplay/storm_commando/armor_storm_commando_bicep_camo_l.iff", },
+	{"object/tangible/wearables/armor/roleplay/storm_commando/armor_storm_commando_bicep_camo_r.iff", },
+	{"object/tangible/wearables/armor/roleplay/storm_commando/armor_storm_commando_bracer_camo_l.iff", },
+	{"object/tangible/wearables/armor/roleplay/storm_commando/armor_storm_commando_bracer_camo_r.iff", },
+	{"object/tangible/wearables/armor/roleplay/storm_commando/armor_storm_commando_boots_camo.iff", },
+	{"object/tangible/wearables/armor/roleplay/storm_commando/armor_storm_commando_chest_plate_camo.iff", },
+	{"object/tangible/wearables/armor/roleplay/storm_commando/armor_storm_commando_leggings_camo.iff", },
+	{"object/tangible/wearables/armor/roleplay/storm_commando/armor_storm_commando_gloves_camo.iff", },
+	{"object/tangible/wearables/armor/roleplay/storm_commando/armor_storm_commando_helmet_camo.iff", },
 }
