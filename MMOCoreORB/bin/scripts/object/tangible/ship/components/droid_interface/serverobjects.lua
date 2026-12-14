@@ -158,4 +158,3 @@ includeFile("tangible/ship/components/droid_interface/ddi_subpro_improved_jrd33.
 includeFile("tangible/ship/components/droid_interface/ddi_subpro_jrd33.lua")
 includeFile("tangible/ship/components/droid_interface/ddi_tiefighter_basic.lua")
 includeFile("tangible/ship/components/droid_interface/ddi_z95_basic.lua")
-includeFile("tangible/ship/components/droid_interface/droid_interface_test.lua")

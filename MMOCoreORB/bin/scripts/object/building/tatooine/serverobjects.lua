@@ -103,7 +103,6 @@ includeFile("building/tatooine/tower_jabbas_palace.lua")
 
 includeFile("building/tatooine/cantina_tatooine_empty.lua")
 includeFile("building/tatooine/cloning_facility_tatooine_empty.lua")
-includeFile("building/tatooine/fort_tusken_empty.lua")
 includeFile("building/tatooine/guild_combat_tatooine_style_01_empty.lua")
 includeFile("building/tatooine/guild_commerce_tatooine_style_01_empty.lua")
 includeFile("building/tatooine/guild_theater_tatooine_style_01_empty.lua")

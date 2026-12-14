@@ -2,7 +2,7 @@
 -- These files were created for Empire in Flames but are made available on MtG. If you use them, give Abi a thanks in whatever cyellowits you have on your site.
 -- Слава Україні! русский корабль, иди нахуй
 
-object_tangible_furniture_all_frn_all_light_lamp_puck_blue = object_tangible_furniture_all_shayellow_frn_all_light_lamp_puck_blue:new {
+object_tangible_furniture_all_frn_all_light_lamp_puck_blue = object_tangible_furniture_all_shared_frn_all_light_lamp_puck_blue:new {
 
 
 	numberExperimentalProperties = {1, 1, 1, 1},

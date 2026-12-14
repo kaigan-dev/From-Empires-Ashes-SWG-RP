@@ -45,7 +45,6 @@
 --Children folder includes
 
 -- Server Objects
-includeFile("tangible/ship/components/booster/booster_test.lua")
 includeFile("tangible/ship/components/booster/bst_corellian_advanced_thrust_enhancer.lua")
 includeFile("tangible/ship/components/booster/bst_corellian_elite_thrust_enhancer.lua")
 includeFile("tangible/ship/components/booster/bst_corellian_experimental_tjh3.lua")
@@ -181,4 +180,3 @@ includeFile("tangible/ship/components/booster/bst_surronian_nomad_x4.lua")
 includeFile("tangible/ship/components/booster/bst_surronian_nomad_x8.lua")
 includeFile("tangible/ship/components/booster/bst_tiefighter_basic.lua")
 includeFile("tangible/ship/components/booster/bst_z95_basic.lua")
-includeFile("tangible/ship/components/booster/xwing_booster_test.lua")

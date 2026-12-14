@@ -104,6 +104,7 @@ includeFile("tangible/borrp/serverobjects.lua")
 includeFile("static/borrie/banner/serverobjects.lua")
 includeFile("tangible/borrie/banner/serverobjects.lua")
 includeFile("static/borrie/rock/serverobjects.lua")
+includeFile("static/borrie/slab/serverobjects.lua")
 includeFile("static/borrie/shrub/serverobjects.lua")
 includeFile("static/borrie/tree/serverobjects.lua")
 
@@ -142,3 +143,4 @@ includeFile("tangible/borrp/item/serverobjects.lua")
 
 
 includeFile("tangible/borrie/cantina/serverobjects.lua")
+includeFile("fea_world_props/serverobjects.lua")

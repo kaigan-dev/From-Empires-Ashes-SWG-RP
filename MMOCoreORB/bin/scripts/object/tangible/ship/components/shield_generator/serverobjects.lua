@@ -172,4 +172,3 @@ includeFile("tangible/ship/components/shield_generator/shd_unknown_holosteel_x1.
 includeFile("tangible/ship/components/shield_generator/shd_unknown_holosteel_x2.lua")
 includeFile("tangible/ship/components/shield_generator/shd_unknown_proton_projector.lua")
 includeFile("tangible/ship/components/shield_generator/shd_z95_basic.lua")
-includeFile("tangible/ship/components/shield_generator/shield_generator_test.lua")

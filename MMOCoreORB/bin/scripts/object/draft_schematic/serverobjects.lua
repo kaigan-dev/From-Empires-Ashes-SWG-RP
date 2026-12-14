@@ -59,7 +59,6 @@ includeFile("draft_schematic/slicing/serverobjects.lua")
 includeFile("draft_schematic/space/serverobjects.lua")
 includeFile("draft_schematic/spices/serverobjects.lua")
 includeFile("draft_schematic/structure/serverobjects.lua")
-includeFile("draft_schematic/test/serverobjects.lua")
 includeFile("draft_schematic/vehicle/serverobjects.lua")
 includeFile("draft_schematic/weapon/serverobjects.lua")
 

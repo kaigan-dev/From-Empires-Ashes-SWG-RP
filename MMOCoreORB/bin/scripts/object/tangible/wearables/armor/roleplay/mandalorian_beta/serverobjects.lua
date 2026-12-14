@@ -7,4 +7,3 @@ includeFile("tangible/wearables/armor/roleplay/mandalorian_beta/armor_mandaloria
 includeFile("tangible/wearables/armor/roleplay/mandalorian_beta/armor_mandalorian_beta_helmet.lua")
 includeFile("tangible/wearables/armor/roleplay/mandalorian_beta/armor_mandalorian_beta_leggings.lua")
 includeFile("tangible/wearables/armor/roleplay/mandalorian_beta/armor_mandalorian_beta_shoes.lua")
-includeFile("tangible/wearables/armor/roleplay/mandalorian_beta/armor_mandalorian_beta_helmet_lite.lua")
