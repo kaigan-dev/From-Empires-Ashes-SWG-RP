@@ -246,3 +246,8 @@ includeFile("tangible/furniture/all/frn_all_light_lamp_tatt_purple_s01.lua")
 includeFile("tangible/furniture/all/frn_all_light_lamp_tatt_red_s01.lua")
 includeFile("tangible/furniture/all/frn_all_light_lamp_tatt_yellow_s01.lua")
 
+includeFile("tangible/furniture/all/frn_all_light_lamp_free_orange_s02.lua")
+includeFile("tangible/furniture/all/frn_all_light_lamp_free_red_s04.lua")
+includeFile("tangible/furniture/all/frn_all_light_lamp_free_yellow_s02.lua")
+includeFile("tangible/furniture/all/frn_all_light_lamp_free_yellow_s03.lua")
+includeFile("tangible/furniture/all/frn_all_light_lamp_free_blue_s04.lua")
