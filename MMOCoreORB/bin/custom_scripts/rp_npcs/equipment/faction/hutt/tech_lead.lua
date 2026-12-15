@@ -7,5 +7,5 @@ equipment = {
 	{"object/tangible/wearables/armor/roleplay/ubese/armor_ubese_bracer_l.iff", "/private/index_color_1", 39, },
 	{"object/tangible/wearables/armor/roleplay/ubese/armor_ubese_bracer_r.iff", "/private/index_color_1", 39, },
 	{"object/tangible/wearables/armor/roleplay/ubese/armor_ubese_gloves.iff", },
-	{"object/tangible/wearables/armor/roleplay/ubese/armor_ubese_bandolier.iff", },
+	{"object/tangible/wearables/armor/ubese/armor_ubese_bandolier.iff", },
 }

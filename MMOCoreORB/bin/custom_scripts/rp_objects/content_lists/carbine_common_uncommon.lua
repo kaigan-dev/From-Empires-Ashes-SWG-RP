@@ -8,4 +8,6 @@ content = {
 	{"object/weapon/roleplay/ranged/carbine/corestrike_rancor_carbine.iff", },
 	{"object/weapon/roleplay/ranged/carbine/elite_carbine.iff", },
 	{"object/weapon/roleplay/ranged/carbine/laser_carbine.iff", },
+	{"object/weapon/roleplay/ranged/carbine/tusken_carbine.iff", },
+	
 }
