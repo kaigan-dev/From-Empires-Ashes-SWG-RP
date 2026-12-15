@@ -990,3 +990,87 @@ object_tangible_wearables_bodysuit_shared_bodysuit_rodian_hunter = SharedTangibl
 }
 ObjectTemplates:addClientTemplate(object_tangible_wearables_bodysuit_shared_bodysuit_rodian_hunter, "object/tangible/wearables/bodysuit/shared_bodysuit_rodian_hunter.iff")
 --****************************************************************************************************************************************************************************
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+object_tangible_wearables_bodysuit_shared_bodysuit_s01_over = SharedTangibleObjectTemplate:new {
+	clientTemplateFileName = "object/tangible/wearables/bodysuit/shared_bodysuit_s01_over.iff"
+	
+}
+
+ObjectTemplates:addClientTemplate(object_tangible_wearables_bodysuit_shared_bodysuit_s01_over, "object/tangible/wearables/bodysuit/shared_bodysuit_s01_over.iff")
+
+object_tangible_wearables_bodysuit_shared_bodysuit_s06_over = SharedTangibleObjectTemplate:new {
+	clientTemplateFileName = "object/tangible/wearables/bodysuit/shared_bodysuit_s06_over.iff"
+	
+}
+
+ObjectTemplates:addClientTemplate(object_tangible_wearables_bodysuit_shared_bodysuit_s06_over, "object/tangible/wearables/bodysuit/shared_bodysuit_s06_over.iff")
+
+
+object_tangible_wearables_bodysuit_shared_bodysuit_s08_over = SharedTangibleObjectTemplate:new {
+	clientTemplateFileName = "object/tangible/wearables/bodysuit/shared_bodysuit_s08_over.iff"
+
+}
+
+ObjectTemplates:addClientTemplate(object_tangible_wearables_bodysuit_shared_bodysuit_s08_over, "object/tangible/wearables/bodysuit/shared_bodysuit_s08_over.iff")
+
+object_tangible_wearables_bodysuit_shared_bodysuit_s12_over = SharedTangibleObjectTemplate:new {
+	clientTemplateFileName = "object/tangible/wearables/bodysuit/shared_bodysuit_s12_over.iff"
+	
+}
+
+ObjectTemplates:addClientTemplate(object_tangible_wearables_bodysuit_shared_bodysuit_s12_over, "object/tangible/wearables/bodysuit/shared_bodysuit_s12_over.iff")
+
+object_tangible_wearables_bodysuit_shared_bodysuit_s13_over = SharedTangibleObjectTemplate:new {
+	clientTemplateFileName = "object/tangible/wearables/bodysuit/shared_bodysuit_s13_over.iff"
+	
+}
+
+ObjectTemplates:addClientTemplate(object_tangible_wearables_bodysuit_shared_bodysuit_s13_over, "object/tangible/wearables/bodysuit/shared_bodysuit_s13_over.iff")
+
+object_tangible_wearables_bodysuit_shared_bodysuit_s14_over = SharedTangibleObjectTemplate:new {
+	clientTemplateFileName = "object/tangible/wearables/bodysuit/shared_bodysuit_s14_over.iff"
+
+}
+
+ObjectTemplates:addClientTemplate(object_tangible_wearables_bodysuit_shared_bodysuit_s14_over, "object/tangible/wearables/bodysuit/shared_bodysuit_s14_over.iff")
+
+object_tangible_wearables_bodysuit_shared_bodysuit_s15_over = SharedTangibleObjectTemplate:new {
+	clientTemplateFileName = "object/tangible/wearables/bodysuit/shared_bodysuit_s15_over.iff"
+	
+}
+
+ObjectTemplates:addClientTemplate(object_tangible_wearables_bodysuit_shared_bodysuit_s15_over, "object/tangible/wearables/bodysuit/shared_bodysuit_s15_over.iff")
+
+object_tangible_wearables_bodysuit_shared_bodysuit_s16_over = SharedTangibleObjectTemplate:new {
+	clientTemplateFileName = "object/tangible/wearables/bodysuit/shared_bodysuit_s16_over.iff"
+
+}
+
+ObjectTemplates:addClientTemplate(object_tangible_wearables_bodysuit_shared_bodysuit_s16_over, "object/tangible/wearables/bodysuit/shared_bodysuit_s16_over.iff")
+
+
+object_tangible_wearables_bodysuit_shared_bodysuit_rodian_hunter_over = SharedTangibleObjectTemplate:new {
+	clientTemplateFileName = "object/tangible/wearables/bodysuit/shared_bodysuit_rodian_hunter_over.iff"
+}
+ObjectTemplates:addClientTemplate(object_tangible_wearables_bodysuit_shared_bodysuit_rodian_hunter_over, "object/tangible/wearables/bodysuit/shared_bodysuit_rodian_hunter_over.iff")
+--****************************************************************************************************************************************************************************

@@ -43,6 +43,8 @@ public:
 
 			ManagedReference<SceneObject*> object;			  // The Target Object
 			ManagedReference<CreatureObject*> targetCreature; // The Target Object as a Creature
+			ManagedReference<AiAgent*> pet;
+			bool rollOtherFlag = false;
 
 			if(adminLevelCheck) {
 				if(creature->getStoredInt("block_target_rolling") != 1) {
@@ -52,16 +54,46 @@ public:
 								if (object == nullptr) {
 									targetCreature = creature;
 								}
-						if (object->isCreatureObject())
+						if (object->isCreatureObject()) {
 							targetCreature = object->asCreatureObject();
+							rollOtherFlag = true;
+						}
 						else
 							targetCreature = creature;
 					} else
 						targetCreature = creature;
 				} else 
 					targetCreature = creature;
-			} else 
+			} else if(creature->getStoredInt("block_target_rolling") != 1) {
+				//creature->sendSystemMessage("DEBUG: You are not an admin.");
+				if (target != 0) {
+					//creature->sendSystemMessage("DEBUG: You have a target.");
+					object = server->getZoneServer()->getObject(target, false);
+					//if (object->isCreatureObject())
+					if (object == nullptr) {
+						//creature->sendSystemMessage("DEBUG: Your target is null though.");
+						targetCreature = creature;
+					} else if (object->isCreatureObject()) {
+						//creature->sendSystemMessage("DEBUG: Your target is a creature.");
+						for (int i = 0; i < ghost->getActivePetsSize(); ++i) {
+							pet = ghost->getActivePet(i);
+							if(creature == object->asCreatureObject()->getLinkedCreature().get()) {
+								targetCreature = object->asCreatureObject();
+								//creature->sendSystemMessage("DEBUG: You own the target creature. Setting it as the target for rolling.");
+								rollOtherFlag = true;
+							} else {
+								targetCreature = creature;
+							}
+						}
+					} else {
+						targetCreature = creature;
+					}
+				}
+			}
+
+			if(rollOtherFlag == false) {
 				targetCreature = creature;
+			}
 			
 
 			String command, Result, secondCommand, thirdCommand;
@@ -85,7 +117,7 @@ public:
 					HelpDisplay(creature);
 					return SUCCESS;
 				} else if ((BorSkill::GetStringIsSkill(command) || BorSkill::GetStringIsAttribute(command)) && (secondCommand == "" || secondCommand == "secret" || secondCommand == "Secret" || secondCommand == "SECRET")) {     //Roll without Advantage or Disadvantage
-					if(adminLevelCheck > 0) {
+					if(adminLevelCheck > 0 || rollOtherFlag) {
 						if(secondCommand == "secret") {
 							BorrieRPG::BroadcastAmongAdmins(targetCreature, BorDice::RollSkill(targetCreature, command, secondCommand));
 						}
@@ -132,10 +164,11 @@ public:
 						creature->sendSystemMessage("ERROR: Attempted to roll die for " + command + " and failed.");
 					} else
 						if(adminLevelCheck > 0) {
-							BorrieRPG::BroadcastRoll(targetCreature, Result);
-						} else {
 							BorrieRPG::BroadcastRoll(creature, targetCreature, Result);
-						}						
+						} else {
+							BorrieRPG::BroadcastRoll(targetCreature, Result);
+							
+						}				
 				} else {
 					throw Exception();
 				}

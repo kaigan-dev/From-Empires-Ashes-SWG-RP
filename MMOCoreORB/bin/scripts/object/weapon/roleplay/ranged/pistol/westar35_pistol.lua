@@ -16,7 +16,7 @@ object_weapon_roleplay_ranged_pistol_westar35_pistol = object_weapon_ranged_pist
 	--Damage (minDamage[d]maxDamage) i.e. (2d20)
 	minDamage = 2, --Amount of Die used in Damage
 	maxDamage = 3, --Type of Die used in Damage
-	bonusDamage = 4,
+	bonusDamage = 3,
 	
 	noPowerAttack = true,
 
@@ -31,8 +31,8 @@ object_weapon_roleplay_ranged_pistol_westar35_pistol = object_weapon_ranged_pist
 
 	lightsaberresist = 0,
 	
-	rarity="Legendary",
-	itemValue = 20000,
+	rarity="Epic",
+	itemValue = 10000,
 	maxAmmo = 6,
 	ammoType = "ammo_energy", 
 

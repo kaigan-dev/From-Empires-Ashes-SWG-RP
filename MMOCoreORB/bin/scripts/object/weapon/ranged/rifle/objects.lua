@@ -1278,3 +1278,11 @@ object_weapon_ranged_rifle_shared_rifle_dlt19x = SharedWeaponObjectTemplate:new 
 	clientTemplateFileName = "object/weapon/ranged/rifle/shared_rifle_dlt19x.iff"
 }
 ObjectTemplates:addClientTemplate(object_weapon_ranged_rifle_shared_rifle_dlt19x, "object/weapon/ranged/rifle/shared_rifle_dlt19x.iff")
+
+
+
+--*************************************************************************************************************************************************
+object_weapon_ranged_rifle_shared_rifle_galaar = SharedWeaponObjectTemplate:new {
+	clientTemplateFileName = "object/weapon/ranged/rifle/shared_rifle_galaar.iff"
+}
+ObjectTemplates:addClientTemplate(object_weapon_ranged_rifle_shared_rifle_galaar, "object/weapon/ranged/rifle/shared_rifle_galaar.iff")

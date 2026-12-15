@@ -1,0 +1,4 @@
+object_tangible_wearables_bodysuit_bodysuit_rodian_hunter_over = object_tangible_wearables_bodysuit_shared_bodysuit_rodian_hunter_over:new {
+
+}
+ObjectTemplates:addTemplate(object_tangible_wearables_bodysuit_bodysuit_rodian_hunter_over, "object/tangible/wearables/bodysuit/bodysuit_rodian_hunter_over.iff")

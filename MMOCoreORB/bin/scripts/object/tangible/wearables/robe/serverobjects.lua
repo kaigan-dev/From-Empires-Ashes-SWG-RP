@@ -73,4 +73,4 @@ includeFile("tangible/wearables/robe/robe_necrosis.lua")
 includeFile("tangible/wearables/robe/robe_jedi_anakin_s03.lua")
 includeFile("tangible/wearables/robe/robe_jedi_anakin_s03_hue.lua")
 includeFile("tangible/wearables/robe/robe_jedi_light_s03_hue.lua")
-
+includeFile("tangible/wearables/robe/robe_s05_h1_over.lua")

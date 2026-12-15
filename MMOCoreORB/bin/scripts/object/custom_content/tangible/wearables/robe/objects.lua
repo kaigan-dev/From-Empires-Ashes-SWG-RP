@@ -77,3 +77,20 @@ object_tangible_wearables_robe_shared_jedi_tabard_s01 = SharedTangibleObjectTemp
 ObjectTemplates:addClientTemplate(object_tangible_wearables_robe_shared_jedi_tabard_s01, "object/tangible/wearables/robe/shared_jedi_tabard_s01.iff")
 
 --********************************************
+
+
+
+
+object_tangible_wearables_robe_shared_exar_cultist_hood_up_over = SharedTangibleObjectTemplate:new {
+	clientTemplateFileName = "object/tangible/wearables/robe/shared_exar_cultist_hood_up_over.iff"
+}
+ObjectTemplates:addClientTemplate(object_tangible_wearables_robe_shared_exar_cultist_hood_up_over, "object/tangible/wearables/robe/shared_exar_cultist_hood_up_over.iff")
+
+--********************************************
+
+object_tangible_wearables_robe_shared_exar_cultist_hood_up_f_over = SharedTangibleObjectTemplate:new {
+	clientTemplateFileName = "object/tangible/wearables/robe/shared_exar_cultist_hood_up_f_over.iff"
+}
+ObjectTemplates:addClientTemplate(object_tangible_wearables_robe_shared_exar_cultist_hood_up_f_over, "object/tangible/wearables/robe/shared_exar_cultist_hood_up_f_over.iff")
+
+--********************************************

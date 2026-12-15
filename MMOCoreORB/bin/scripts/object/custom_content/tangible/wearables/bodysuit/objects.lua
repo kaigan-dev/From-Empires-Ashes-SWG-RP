@@ -19,3 +19,11 @@ object_tangible_wearables_bodysuit_shared_bodysuit_trando_slaver = SharedTangibl
 	clientTemplateFileName = "object/tangible/wearables/bodysuit/shared_bodysuit_trando_slaver.iff"
 }
 ObjectTemplates:addClientTemplate(object_tangible_wearables_bodysuit_shared_bodysuit_trando_slaver, "object/tangible/wearables/bodysuit/shared_bodysuit_trando_slaver.iff")
+
+
+
+
+object_tangible_wearables_bodysuit_shared_bodysuit_trando_slaver_over = SharedTangibleObjectTemplate:new {
+	clientTemplateFileName = "object/tangible/wearables/bodysuit/shared_bodysuit_trando_slaver_over.iff"
+}
+ObjectTemplates:addClientTemplate(object_tangible_wearables_bodysuit_shared_bodysuit_trando_slaver_over, "object/tangible/wearables/bodysuit/shared_bodysuit_trando_slaver_over.iff")

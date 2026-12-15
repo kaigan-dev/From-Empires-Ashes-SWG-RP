@@ -1,0 +1,5 @@
+
+object_tangible_tcg_series1_wearable_orange_flightsuit_over = object_tangible_tcg_series1_shared_wearable_orange_flightsuit_over:new {
+
+}
+ObjectTemplates:addTemplate(object_tangible_tcg_series1_wearable_orange_flightsuit_over, "object/tangible/tcg/series1/wearable_orange_flightsuit_over.iff")

@@ -29,3 +29,5 @@ includeFile("custom_content/tangible/tcg/series6/structure_deed_rebel_spire.lua"
 includeFile("custom_content/tangible/tcg/series6/wearable_greedos_outfit.lua")
 includeFile("custom_content/tangible/tcg/series6/wearable_guise_of_fire.lua")
 includeFile("custom_content/tangible/tcg/series6/wearable_guise_of_ice.lua")
+
+includeFile("custom_content/tangible/tcg/series6/wearable_greedos_outfit_over.lua")

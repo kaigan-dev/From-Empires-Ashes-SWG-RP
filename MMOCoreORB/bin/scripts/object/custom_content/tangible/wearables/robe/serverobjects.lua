@@ -9,6 +9,7 @@ includeFile("custom_content/tangible/wearables/robe/robe_s32_h1.lua")
 includeFile("custom_content/tangible/wearables/robe/robe_s33.lua")
 includeFile("custom_content/tangible/wearables/robe/robe_s33_h1.lua")
 includeFile("custom_content/tangible/wearables/robe/jedi_tabard_s01.lua")
-
+includeFile("custom_content/tangible/wearables/robe/exar_cultist_hood_up_over.lua")
+includeFile("custom_content/tangible/wearables/robe/exar_cultist_hood_up_f_over.lua")
 
 

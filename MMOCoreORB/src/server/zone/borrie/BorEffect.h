@@ -184,7 +184,7 @@ public:
 
 		targetCreature->doAnimation(animName);
 		uint32 animCRC = animName.hashCode();
-		creature->doCombatAnimation(targetCreature, animCRC, 0x01, 0x00);
+		creature->doCombatAnimation(targetCreature, animCRC, 0x01, 0xFF);
 	}
 
 	static void MakePlayerMeditate(CreatureObject* creature) {
@@ -224,7 +224,7 @@ public:
 			if (storedTarget->getZone() == creature->getZone()) {
 				if (storedTarget->isCreatureObject()) {
 					uint32 animCRC = GetDefaultAttackAnimation(storedTarget->asTangibleObject(), storedTarget->asCreatureObject()->getWeapon(), 0, 10).hashCode();
-					storedTarget->asCreatureObject()->doCombatAnimation(target->asCreatureObject(), animCRC, 0x1, 0x00);
+					storedTarget->asCreatureObject()->doCombatAnimation(target->asCreatureObject(), animCRC, 0x1, 0xFF);
 				}
 			} else {
 				creature->sendSystemMessage("Your current stored target is on the wrong planet.");
@@ -259,7 +259,7 @@ public:
 		} else if(mode == "miss") {
 			hitStatus = 0x0;
 		}
-		reactee->doCombatAnimation(reactor, animCRC, hitStatus, 0x00);
+		reactee->doCombatAnimation(reactor, animCRC, hitStatus, 0xFF);
 	}
 
 	static String GetDefaultAttackAnimation(TangibleObject* attacker, WeaponObject* weapon, uint8 hitLocation, int damage) {

@@ -386,6 +386,7 @@ void WeaponObjectImplementation::fillAttributeList(AttributeListMessage* alm, Cr
 		}
 	} */
 
+
 	if (bDamage > 0)
 		dmg << minDmg << "d" << maxDmg << " + " << bDamage;
 	else 
@@ -553,6 +554,10 @@ void WeaponObjectImplementation::fillAttributeList(AttributeListMessage* alm, Cr
 		powerupObject->fillWeaponAttributeList(alm, _this.getReferenceUnsafeStaticCast());
 
 	*/
+
+
+	
+
 	if (sliced == 1)
 		alm->insertAttribute("wpn_attr", "@obj_attr_n:hacked1");
 
@@ -582,8 +587,16 @@ void WeaponObjectImplementation::fillAttributeList(AttributeListMessage* alm, Cr
 		alm->insertAttribute("restrictions.no_aimed_attack", "True");
 	}
 
+	/*
 	if(weaponTemplate->getIsLightsaberResistent()) {
 		alm->insertAttribute("restrictions.lightsaber_resistant", "True");
+	}
+	*/
+
+	if(weaponTemplate->getIsLightsaberResistent() == true) {
+		alm->insertAttribute("saberResist", "Yes");
+	} else {
+		alm->insertAttribute("saberResist", "No");
 	}
 
 	if(weaponTemplate->getDodgeIsRestricted()) {
