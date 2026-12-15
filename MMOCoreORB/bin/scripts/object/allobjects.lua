@@ -1312,6 +1312,7 @@ includeFile("tangible/borrie/banner/objects.lua")
 
 includeFile("tangible/borrie/tatooine/objects.lua")
 includeFile("static/borrie/tatooine/objects.lua")
+includeFile("static/borrie/slab/objects.lua")
 
 includeFile("tangible/borrie/kitchen/objects.lua")
 
