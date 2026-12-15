@@ -43,6 +43,7 @@
 --Children folder includes
 -- FEA fallback templates: loaded FIRST, so any other script that registers the same
 -- object (public or private, e.g. borrierpg) is loaded later and wins
+includeFile("fea_world_props/serverobjects.lua")
 includeFile("static/borrie/slab/serverobjects.lua")
 
 includeFile("battlefield_marker/serverobjects.lua")
