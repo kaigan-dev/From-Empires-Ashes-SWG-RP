@@ -1,5 +1,5 @@
 
-object_weapon_ranged_carbine_carbine_a280cfe = object_weapon_carbine_carbine_shared_carbine_a280cfe:new {
+object_weapon_ranged_carbine_carbine_a280cfe = object_weapon_ranged_carbine_shared_carbine_a280cfe:new {
 	
 	playerRaces = { "object/creature/player/bothan_male.iff",
 				"object/creature/player/bothan_female.iff",
