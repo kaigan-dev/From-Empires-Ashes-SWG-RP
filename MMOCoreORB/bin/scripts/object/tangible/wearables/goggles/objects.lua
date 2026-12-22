@@ -477,3 +477,85 @@ object_tangible_wearables_goggles_goggles_eyepatch_r_s01 = SharedTangibleObjectT
 ObjectTemplates:addClientTemplate(object_tangible_wearables_goggles_goggles_eyepatch_r_s01, "object/tangible/wearables/goggles/goggles_eyepatch_r_s01.iff")
 --************************************************************************************************************************************************************
 
+
+
+
+
+
+
+
+
+
+
+object_tangible_wearables_goggles_shared_goggles_s01_over = SharedTangibleObjectTemplate:new {
+	clientTemplateFileName = "object/tangible/wearables/goggles/shared_goggles_s01_over.iff"
+	
+}
+
+ObjectTemplates:addClientTemplate(object_tangible_wearables_goggles_shared_goggles_s01_over, "object/tangible/wearables/goggles/shared_goggles_s01_over.iff")
+
+object_tangible_wearables_goggles_shared_goggles_s02_over = SharedTangibleObjectTemplate:new {
+	clientTemplateFileName = "object/tangible/wearables/goggles/shared_goggles_s02_over.iff"
+	
+}
+
+ObjectTemplates:addClientTemplate(object_tangible_wearables_goggles_shared_goggles_s02_over, "object/tangible/wearables/goggles/shared_goggles_s02_over.iff")
+
+object_tangible_wearables_goggles_shared_goggles_s03_over = SharedTangibleObjectTemplate:new {
+	clientTemplateFileName = "object/tangible/wearables/goggles/shared_goggles_s03_over.iff"
+	
+}
+
+ObjectTemplates:addClientTemplate(object_tangible_wearables_goggles_shared_goggles_s03_over, "object/tangible/wearables/goggles/shared_goggles_s03_over.iff")
+
+object_tangible_wearables_goggles_shared_goggles_s04_over = SharedTangibleObjectTemplate:new {
+	clientTemplateFileName = "object/tangible/wearables/goggles/shared_goggles_s04_over.iff"
+	
+}
+
+ObjectTemplates:addClientTemplate(object_tangible_wearables_goggles_shared_goggles_s04_over, "object/tangible/wearables/goggles/shared_goggles_s04_over.iff")
+
+object_tangible_wearables_goggles_shared_goggles_s05_over = SharedTangibleObjectTemplate:new {
+	clientTemplateFileName = "object/tangible/wearables/goggles/shared_goggles_s05_over.iff"
+	
+}
+
+ObjectTemplates:addClientTemplate(object_tangible_wearables_goggles_shared_goggles_s05_over, "object/tangible/wearables/goggles/shared_goggles_s05_over.iff")
+
+object_tangible_wearables_goggles_shared_goggles_s06_over = SharedTangibleObjectTemplate:new {
+	clientTemplateFileName = "object/tangible/wearables/goggles/shared_goggles_s06_over.iff"
+	
+}
+
+ObjectTemplates:addClientTemplate(object_tangible_wearables_goggles_shared_goggles_s06_over, "object/tangible/wearables/goggles/shared_goggles_s06_over.iff")
+
+object_tangible_wearables_goggles_shared_rebreather_over = SharedTangibleObjectTemplate:new {
+	clientTemplateFileName = "object/tangible/wearables/goggles/shared_rebreather_over.iff"
+	
+}
+
+ObjectTemplates:addClientTemplate(object_tangible_wearables_goggles_shared_rebreather_over, "object/tangible/wearables/goggles/shared_rebreather_over.iff")
+
+object_tangible_wearables_goggles_shared_blindfold_s01_over = SharedTangibleObjectTemplate:new {
+	clientTemplateFileName = "object/tangible/wearables/goggles/shared_blindfold_s01_over.iff"
+}
+
+ObjectTemplates:addClientTemplate(object_tangible_wearables_goggles_shared_blindfold_s01_over, "object/tangible/wearables/goggles/shared_blindfold_s01_over.iff")
+
+object_tangible_wearables_goggles_shared_goggles_kubaz_s01_over = SharedTangibleObjectTemplate:new {
+	clientTemplateFileName = "object/tangible/wearables/goggles/shared_goggles_kubaz_s01_over.iff"
+}
+ObjectTemplates:addClientTemplate(object_tangible_wearables_goggles_shared_goggles_kubaz_s01_over, "object/tangible/wearables/goggles/shared_goggles_kubaz_s01_over.iff")
+--****************************************************************************************************************************************************************
+
+object_tangible_wearables_goggles_goggles_eyepatch_l_s01_over = SharedTangibleObjectTemplate:new {
+	clientTemplateFileName = "object/tangible/wearables/goggles/goggles_eyepatch_l_s01_over.iff"
+}
+ObjectTemplates:addClientTemplate(object_tangible_wearables_goggles_goggles_eyepatch_l_s01_over, "object/tangible/wearables/goggles/goggles_eyepatch_l_s01_over.iff")
+--************************************************************************************************************************************************************
+object_tangible_wearables_goggles_goggles_eyepatch_r_s01_over = SharedTangibleObjectTemplate:new {
+	clientTemplateFileName = "object/tangible/wearables/goggles/goggles_eyepatch_r_s01_over.iff"
+}
+ObjectTemplates:addClientTemplate(object_tangible_wearables_goggles_goggles_eyepatch_r_s01_over, "object/tangible/wearables/goggles/goggles_eyepatch_r_s01_over.iff")
+--************************************************************************************************************************************************************
+

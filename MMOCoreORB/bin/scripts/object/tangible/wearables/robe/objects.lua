@@ -1380,3 +1380,18 @@ object_tangible_wearables_robe_shared_robe_s05_h1_over = SharedTangibleObjectTem
 }
 
 ObjectTemplates:addClientTemplate(object_tangible_wearables_robe_shared_robe_s05_h1_over, "object/tangible/wearables/robe/shared_robe_s05_h1_over.iff")
+
+
+object_tangible_wearables_robe_shared_robe_s05_over = SharedTangibleObjectTemplate:new {
+	clientTemplateFileName = "object/tangible/wearables/robe/shared_robe_s05_over.iff"
+}
+
+ObjectTemplates:addClientTemplate(object_tangible_wearables_robe_shared_robe_s05_over, "object/tangible/wearables/robe/shared_robe_s05_over.iff")
+
+
+object_tangible_wearables_robe_shared_robe_s27_over = SharedTangibleObjectTemplate:new {
+	clientTemplateFileName = "object/tangible/wearables/robe/shared_robe_s27_over.iff"
+}
+
+ObjectTemplates:addClientTemplate(object_tangible_wearables_robe_shared_robe_s27_over, "object/tangible/wearables/robe/shared_robe_s27_over.iff")
+

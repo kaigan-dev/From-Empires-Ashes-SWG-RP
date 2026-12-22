@@ -10,4 +10,16 @@ content = {
 	{"object/tangible/wearables/goggles/shared_goggles_kubaz_s01.iff",},
 	{"object/tangible/wearables/goggles/goggles_eyepatch_r_s01.iff",},
 	{"object/tangible/wearables/goggles/goggles_eyepatch_l_s01.iff",},
+	
+	{"object/tangible/wearables/goggles/shared_goggles_s01_over.iff", },
+	{"object/tangible/wearables/goggles/shared_goggles_s02_over.iff", },
+	{"object/tangible/wearables/goggles/shared_goggles_s03_over.iff", },
+	{"object/tangible/wearables/goggles/shared_goggles_s04_over.iff", },
+	{"object/tangible/wearables/goggles/shared_goggles_s05_over.iff", },
+	{"object/tangible/wearables/goggles/shared_goggles_s06_over.iff", },
+	{"object/tangible/wearables/goggles/shared_goggles_anniversary_over.iff", },
+	{"object/tangible/wearables/goggles/shared_blindfold_s01_over.iff", },
+	{"object/tangible/wearables/goggles/shared_goggles_kubaz_s01_over.iff",},
+	{"object/tangible/wearables/goggles/goggles_eyepatch_r_s01_over.iff",},
+	{"object/tangible/wearables/goggles/goggles_eyepatch_l_s01_over.iff",},
 }

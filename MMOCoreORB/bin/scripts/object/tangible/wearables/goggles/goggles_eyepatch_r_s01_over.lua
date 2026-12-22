@@ -1,0 +1,4 @@
+object_tangible_wearables_goggles_goggles_eyepatch_r_s01_over = object_tangible_wearables_goggles_goggles_eyepatch_r_s01_over:new {
+
+}
+ObjectTemplates:addTemplate(object_tangible_wearables_goggles_goggles_eyepatch_r_s01_over, "object/tangible/wearables/goggles/goggles_eyepatch_r_s01_over.iff")
