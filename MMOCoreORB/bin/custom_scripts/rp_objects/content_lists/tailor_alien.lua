@@ -34,5 +34,10 @@ content = {
 	{"object/tangible/wearables/alien/shared_toydarian_m_vest_s02.iff", },
 	{"object/tangible/wearables/alien/shared_ugnaught_robe_s01.iff", },
 	{"object/tangible/wearables/alien/shared_ugnaught_suit_s01.iff", },
+		{"object/tangible/wearables/hat/shared_hat_twilek_s01.iff", },
+	{"object/tangible/wearables/hat/shared_hat_twilek_s02.iff", },
+	{"object/tangible/wearables/hat/shared_hat_twilek_s03.iff", },
+	{"object/tangible/wearables/hat/shared_hat_twilek_s04.iff", },
+	{"object/tangible/wearables/hat/shared_hat_twilek_s05.iff", },
 
 }
