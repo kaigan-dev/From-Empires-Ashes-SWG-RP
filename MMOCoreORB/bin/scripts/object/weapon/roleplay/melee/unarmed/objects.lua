@@ -43,3 +43,8 @@ object_weapon_roleplay_melee_unarmed_crushgaunt = SharedWeaponObjectTemplate:new
 }
 ObjectTemplates:addClientTemplate(object_weapon_roleplay_melee_unarmed_crushgaunt, "object/weapon/roleplay/melee/unarmed/crushgaunt.iff")
 --********************************************************************************************************************************************************
+
+object_weapon_roleplay_melee_unarmed_shared_thorn_pin = SharedWeaponObjectTemplate:new {
+	clientTemplateFileName = "object/weapon/melee/special/shared_knife_pin.iff"
+}
+ObjectTemplates:addClientTemplate(object_weapon_roleplay_melee_unarmed_shared_thorn_pin, "object/weapon/melee/special/shared_knife_pin.iff")
