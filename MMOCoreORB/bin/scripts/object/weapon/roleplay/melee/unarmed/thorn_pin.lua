@@ -1,5 +1,5 @@
 
-object_weapon_roleplay_melee_unarmed_thorn_pin = object_weapon_roleplay_melee_unarmed_shared_thorn_pin:new {
+object_weapon_roleplay_melee_unarmed_thorn_pin = object_weapon_melee_special_shared_knife_pin:new {
 
 	--[Info]
 	customName = "Thorn Pin",
@@ -57,4 +57,4 @@ object_weapon_roleplay_melee_unarmed_thorn_pin = object_weapon_roleplay_melee_un
 	experimentalCombineType = { 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1},
 }
 
-ObjectTemplates:addTemplate(object_weapon_roleplay_melee_unarmed__thorn_pin, "object/weapon/roleplay/melee/unarmed/_thorn_pin.iff")
+ObjectTemplates:addTemplate(object_weapon_roleplay_melee_unarmed_thorn_pin, "object/weapon/roleplay/melee/unarmed/thorn_pin.iff")
