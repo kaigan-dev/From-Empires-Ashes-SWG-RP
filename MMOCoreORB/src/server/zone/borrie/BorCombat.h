@@ -1251,10 +1251,10 @@ public:
 
 
     static void ApplyWeaponlessAdjustedHealthDamage(CreatureObject* creature, String damageType, int damage) {
+        int slot = GetBodyPartTarget();
         ManagedReference<ArmorObject*> armor = BorCharacter::GetArmorAtSlot(creature, GetSlotName(slot));
         int armorProtection = 0;
         int finalDamage = 0;
-        int slot = GetBodyPartTarget();
 
         if (creature->getSkillMod("rp_armor_bonus_kinetic") > 0 || creature->getSkillMod("rp_armor_bonus_energy") > 0 || creature->getSkillMod("rp_armor_bonus_electricity") > 0 || creature->getSkillMod("rp_armor_bonus_stun") > 0 || creature->getSkillMod("rp_armor_bonus_blast") > 0 || creature->getSkillMod("rp_armor_bonus_heat") > 0 || creature->getSkillMod("rp_armor_bonus_cold") > 0 || creature->getSkillMod("rp_armor_bonus_acid") > 0 || creature->getSkillMod("rp_armor_bonus_lightsaber") > 0) {
             armorProtection = GetSkillModArmorValue(creature, damageType);
