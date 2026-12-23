@@ -45,6 +45,7 @@ function BorForce_DominateMind:execute(pPlayer)
 	if(fpi < 1) then
 		BorForceUtility:promptForcePointInput(pPlayer, self.name, "BorForce_DominateMind", "onFPICallback")
 	else 
+		fpi = math.floor(BorForceUtility:capMaximumAllowedForcePoints(pPlayer, fpi))
 		self:performAbility(pPlayer, fpi)
 	end
 end
