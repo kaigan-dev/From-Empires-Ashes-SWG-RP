@@ -1251,7 +1251,7 @@ public:
 
 
     static void ApplyWeaponlessAdjustedHealthDamage(CreatureObject* creature, String damageType, int damage) {
-        int slot = GetBodyPartTarget();
+        int slot = GetSlotHitlocation(GetBodyPartTarget());
         ManagedReference<ArmorObject*> armor = BorCharacter::GetArmorAtSlot(creature, GetSlotName(slot));
         int armorProtection = 0;
         int finalDamage = 0;
