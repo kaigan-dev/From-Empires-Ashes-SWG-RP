@@ -417,7 +417,7 @@ function DantooineKhoondaScreenPlay:spawnSceneObjects()
 	SceneObject(sObj):setDispenserContainer(true)
 	SceneObject(sObj):populateInventoryFromContentList("tailor_alien")
 
-	sObj = spawnSceneObject("rp_dantooine", "object/tangible/furniture/modern/armoire_modern_style_01.iff", 4.5, 3.2, 11.8, 610040182, -0.707104, -0.707105, -0.00133156, 0.00133156) --Wookiee
+	sObj = spawnSceneObject("rp_dantooine", "object/tangible/furniture/modern/chest_modern_style_01.iff", 4.5, 3.2, 11.8, 610040182, -0.707104, -0.707105, -0.00133156, 0.00133156) --Wookiee
 	SceneObject(sObj):setCustomObjectName("Wookiee Wear")
 	SceneObject(sObj):setPublicContainer(true)
 	SceneObject(sObj):setDispenserContainer(true)
