@@ -95,6 +95,7 @@
 
 #include "server/zone/borrie/BorEffect.h"
 #include "server/zone/borrie/BorUtil.h"
+#include "server/zone/borrie/BorCombat.h"
 
 int DirectorManager::DEBUG_MODE = 0;
 int DirectorManager::ERROR_CODE = NO_ERROR;
@@ -4646,9 +4647,9 @@ void DirectorManager::ApplyWeaponlessAdjustedHealthDamage(lua_State* L) {
 	if (targetCreature == nullptr){
 		String err = "A null creature object passed to DirectorManager::ApplyWeaponlessAdjustedHealthDamage";
 		printTraceError(L, err);
-		return 0;
+		return;
 	}
 
 	BorCombat::ApplyWeaponlessAdjustedHealthDamage(targetCreature, damageType, damage);
-	return 1;
+	return;
 }
