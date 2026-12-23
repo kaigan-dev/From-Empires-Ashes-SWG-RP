@@ -1249,6 +1249,98 @@ public:
         }
     }
 
+
+    static void ApplyWeaponlessAdjustedHealthDamage(CreatureObject* creature, String damageType, int damage, int slot) {
+        ManagedReference<ArmorObject*> armor = BorCharacter::GetArmorAtSlot(creature, GetSlotName(slot));
+        int armorProtection = 0;
+        int finalDamage = 0;
+
+        if (creature->getSkillMod("rp_armor_bonus_kinetic") > 0 || creature->getSkillMod("rp_armor_bonus_energy") > 0 || creature->getSkillMod("rp_armor_bonus_electricity") > 0 || creature->getSkillMod("rp_armor_bonus_stun") > 0 || creature->getSkillMod("rp_armor_bonus_blast") > 0 || creature->getSkillMod("rp_armor_bonus_heat") > 0 || creature->getSkillMod("rp_armor_bonus_cold") > 0 || creature->getSkillMod("rp_armor_bonus_acid") > 0 || creature->getSkillMod("rp_armor_bonus_lightsaber") > 0) {
+            armorProtection = GetSkillModArmorValue(creature, damageType);
+            finalDamage = damage - armorProtection;
+            if(finalDamage < 1) finalDamage = 1;
+            BorCharacter::ModPool(creature, "health", finalDamage * -1, true);
+        }
+        else if(armor != nullptr && armor.get() != nullptr) {
+            if(!armor->isBroken()) {
+                // Armor protection is only one if a character is untrained in the use of their armor.
+                armorProtection = 1;
+                if (creature->getSkillMod("rp_strength") >= armor->getRpSkillLevel())
+                {
+                    armorProtection = GetArmorProtection(creature, armor, damageType);
+                    if(armorProtection < 0) {
+                        armorProtection = 0;
+                    }
+                }
+                finalDamage = damage - armorProtection;
+                if(finalDamage < 1) finalDamage = 1;
+                BorCharacter::ModPool(creature, "health", finalDamage * -1, true);
+                String armorName = armor->getCustomObjectName().toString();
+                if(armorName == "") {
+                    armorName = armor->getObjectTemplate()->getObjectName();
+                }
+                    
+                // Armor should not take condition damage greater than its armor protection value.
+                if (damage >= armorProtection) {
+                    if(damageType == "Lightsaber" or damageType == "LIGHTSABER" or damageType == "lightSaber") {
+                        if(armor->getLightSaber() > 0)
+                            armor->setConditionDamage(armor->getConditionDamage() + armorProtection);
+                        else
+                        {
+                            armor->setConditionDamage(armor->getMaxCondition());
+                            if (creature->isPlayerCreature()) {
+                                creature->sendSystemMessage("Your " + armorName + " is destroyed by the lightsaber!"); 
+                            }
+                        }
+                    }
+                    else {
+                        armor->setConditionDamage(armor->getConditionDamage()+ armorProtection);
+                    }
+                    if (creature->isPlayerCreature()) {
+                        creature->sendSystemMessage("Your " + armorName + " absorbed " + String::valueOf(armorProtection) + " damage.");
+                    }
+                    if (creature->getSkillMod("rp_strength") < armor->getRpSkillLevel())
+                    {
+                        if (creature->isPlayerCreature()) {
+                            creature->sendSystemMessage("Your " + armorName + " only protected against 1 point of damage because you do not have enough Strength to use it properly!");
+                        }
+                    }
+                }
+                else {
+                    if(damageType == "Lightsaber" or damageType == "LIGHTSABER" or damageType == "lightSaber") {
+                        if(armor->getLightSaber() > 0)
+                            armor->setConditionDamage(armor->getConditionDamage()+ armorProtection);
+                        else
+                        {
+                            armor->setConditionDamage(armor->getMaxCondition());
+                            if (creature->isPlayerCreature()) {
+                                creature->sendSystemMessage("Your " + armorName + " is destroyed by the lightsaber!");
+                            }
+                        }
+                    }
+                    else {
+                        armor->setConditionDamage(armor->getConditionDamage()+ armorProtection);
+                    }
+                    if (creature->isPlayerCreature()) {
+                        creature->sendSystemMessage("Your " + armorName + " absorbed " + String::valueOf(damage) + " damage.");
+                    }
+                    if (creature->getSkillMod("rp_strength") < armor->getRpSkillLevel())
+                    {
+                        if (creature->isPlayerCreature()) {
+                            creature->sendSystemMessage("Your " + armorName + " only protected against 1 point of damage because you do not have enough Strength to use it properly!");
+                        }
+                    }
+                }           
+            }
+            else { //Take Full Damage
+                BorCharacter::ModPool(creature, "health", damage * -1, true);
+            }
+        }
+        else { //Take Full Damage
+            BorCharacter::ModPool(creature, "health", damage * -1, true);
+        }
+    }
+
     static int GetBodyPartTarget() {
         int targetRoll = BorDice::Roll(1, 20);
         int bodyPartTarget = 1;
