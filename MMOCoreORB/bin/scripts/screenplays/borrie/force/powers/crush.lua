@@ -1,7 +1,9 @@
-local CombatMgr1 = require("server.zone.borrie.BorCombat")
-local CombatMgr2 = require("zone.borrie.BorCombat")
-local CombatMgr3 = require("borrie.BorCombat")
-local CombatMgr4 = require("BorCombat")
+--[[
+local CombatMgr1 = require("server.zone.borrie.BorCombat.h")
+local CombatMgr2 = require("zone.borrie.BorCombat.h")
+local CombatMgr3 = require("borrie.BorCombat.h")
+local CombatMgr4 = require("BorCombat.h")
+--]]
 
 BorForce_Crush = {
 	name = "Force Crush",
@@ -132,7 +134,7 @@ function BorForce_Crush:performAbility(pPlayer, fpi)
 	
 		local targetCreatureRef = CreatureObject(pTarget)
 		--BorCombat.ApplyWeaponlessAdjustedHealthDamage(targetCreatureRef, "KINETIC", totalDamage)
-		BorCombat.ApplyWeaponlessAdjustedHealthDamage(pTarget, "KINETIC", totalDamage)
+		ApplyWeaponlessAdjustedHealthDamage(pTarget, "KINETIC", totalDamage)
 
 		CreatureObject(pPlayer):doAnimation("force_choke_1_particle_level_1")	
 		broadcastMessageWithName(pPlayer, message)

@@ -223,6 +223,9 @@ namespace server {
 		static int broadcastMessageWithName(lua_State* L);
 		static int generateSerial(lua_State* L);
 
+		//FEA functions
+		static void ApplyWeaponlessAdjustedHealthDamage(lua_State* L);
+
 	private:
 		static void setupLuaPackagePath(Lua* luaEngine);
 		static void printTraceError(lua_State* L, const String& error);

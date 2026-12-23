@@ -476,6 +476,9 @@ void DirectorManager::initializeLuaEngine(Lua* luaEngine) {
 	luaEngine->registerFunction("broadcastMessageWithName", broadcastMessageWithName);
 	luaEngine->registerFunction("generateSerial", generateSerial);
 
+	//FEA Functions
+	luaEngine->registerFunction("ApplyWeaponlessAdjustedHealthDamage", ApplyWeaponlessAdjustedHealthDamage);
+
 
 	//Navigation Mesh Management
 	luaEngine->registerFunction("createNavMesh", createNavMesh);
@@ -4630,5 +4633,22 @@ int DirectorManager::generateSerial(lua_State* L) {
 
 	lua_pushstring(L, serial.toCharArray());
 
+	return 1;
+}
+
+
+
+void DirectorManager::ApplyWeaponlessAdjustedHealthDamage(lua_State* L) {
+	int damage = lua_tonumber(L, -1);
+	String damageType = lua_tostring(L, -2);
+	CreatureObject* targetCreature = (CreatureObject*) lua_touserdata(L, -3);
+
+	if (targetCreature == nullptr){
+		String err = "A null creature object passed to DirectorManager::ApplyWeaponlessAdjustedHealthDamage";
+		printTraceError(L, err);
+		return 0;
+	}
+
+	BorCombat::ApplyWeaponlessAdjustedHealthDamage(targetCreature, damageType, damage);
 	return 1;
 }
