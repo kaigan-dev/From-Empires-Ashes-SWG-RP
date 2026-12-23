@@ -344,7 +344,7 @@ function DantooineKhoondaScreenPlay:spawnSceneObjects()
 	SceneObject(sObj):setDispenserContainer(true)
 	SceneObject(sObj):populateInventoryFromContentList("tailor_pants")
 
-    	sObj = spawnSceneObject("rp_dantooine", "object/tangible/furniture/modern/chest_modern_style_01.iff", 9.35, 3.29675, 0.5, 610040182, math.rad(0), math.rad(0), -0.00133156, 0.00133156) --Head & Goggle
+    	sObj = spawnSceneObject("rp_dantooine", "object/tangible/furniture/modern/chest_modern_style_01.iff", 9.35, 3.29675, 0.5, 610040182, 0.707104, 0.707105, -0.00133156, 0.00133156) --Head & Goggle
 	SceneObject(sObj):setCustomObjectName("Headwear & Goggles")
 	SceneObject(sObj):setPublicContainer(true)
 	SceneObject(sObj):setDispenserContainer(true)
@@ -363,7 +363,7 @@ function DantooineKhoondaScreenPlay:spawnSceneObjects()
 	SceneObject(sObj):setDispenserContainer(true)
 	SceneObject(sObj):populateInventoryFromContentList("tailor_jewelry")
 
-	sObj = spawnSceneObject("rp_dantooine", "object/tangible/furniture/modern/armoire_modern_style_01.iff", 2.3, 0.6, 0.8, 610040182, 0.999983, 0) --Footwear
+	sObj = spawnSceneObject("rp_dantooine", "object/tangible/furniture/modern/armoire_modern_style_01.iff", 2.3, 0.6, 0.8, 610040182, 0) --Footwear
 	SceneObject(sObj):setCustomObjectName("Footwear")
 	SceneObject(sObj):setPublicContainer(true)
 	SceneObject(sObj):setDispenserContainer(true)
