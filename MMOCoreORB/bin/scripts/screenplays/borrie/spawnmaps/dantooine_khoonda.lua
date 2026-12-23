@@ -344,7 +344,7 @@ function DantooineKhoondaScreenPlay:spawnSceneObjects()
 	SceneObject(sObj):setDispenserContainer(true)
 	SceneObject(sObj):populateInventoryFromContentList("tailor_pants")
 
-    	sObj = spawnSceneObject("rp_dantooine", "object/tangible/furniture/modern/chest_modern_style_01.iff", 9.35, 3.29675, 0.5, 610040182, math.rad(0), -0.00133156, 0.00133156) --Head & Goggle
+    	sObj = spawnSceneObject("rp_dantooine", "object/tangible/furniture/modern/chest_modern_style_01.iff", 9.35, 3.29675, 0.5, 610040182, math.rad(0), math.rad(0), -0.00133156, 0.00133156) --Head & Goggle
 	SceneObject(sObj):setCustomObjectName("Headwear & Goggles")
 	SceneObject(sObj):setPublicContainer(true)
 	SceneObject(sObj):setDispenserContainer(true)
