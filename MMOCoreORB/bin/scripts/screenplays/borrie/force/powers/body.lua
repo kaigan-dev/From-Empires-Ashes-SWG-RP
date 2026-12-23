@@ -23,7 +23,11 @@ function BorForce_Body:execute(pPlayer)
 	if(fpi < 1) then
 		BorForceUtility:promptForcePointInput(pPlayer, self.name, "BorForce_Body", "onFPICallback")
 	else 
+		local oldfpi = fpi
 		fpi = math.floor(BorForceUtility:capMaximumAllowedForcePoints(pPlayer, fpi))
+		if oldfpi ~= fpi then
+			CreatureObject(pPlayer):sendSystemMessage("Your max Force expenditure is currently " + fpi ". This will rise as you train.")
+		end
 		self:performAbility(pPlayer, fpi)
 	end
 end
