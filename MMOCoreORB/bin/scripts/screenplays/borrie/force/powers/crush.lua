@@ -125,7 +125,7 @@ function BorForce_Crush:performAbility(pPlayer, fpi)
 	if(forceTotal > defenderTotal) then
 		message = message .. ". " .. targetName .. "is lifted off the ground and begins choking for " .. totalDamage .. " damage per turn!"
 	
-		ApplyWeaponlessAdjustedHealthDamage(CreatureObject(pTarget), "KINETIC", totalDamage)
+		BorCombat:ApplyWeaponlessAdjustedHealthDamage(CreatureObject(pTarget), "KINETIC", totalDamage)
 
 		CreatureObject(pPlayer):doAnimation("force_choke_1_particle_level_1")	
 		broadcastMessageWithName(pPlayer, message)
