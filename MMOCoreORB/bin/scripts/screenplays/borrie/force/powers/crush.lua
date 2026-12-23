@@ -134,7 +134,7 @@ function BorForce_Crush:performAbility(pPlayer, fpi)
 	
 		local targetCreatureRef = CreatureObject(pTarget)
 		--BorCombat.ApplyWeaponlessAdjustedHealthDamage(targetCreatureRef, "KINETIC", totalDamage)
-		ApplyWeaponlessAdjustedHealthDamage(pTarget, "kinetic", totalDamage)
+		ApplyWeaponlessAdjustedHealthDamage(pTarget, "Kinetic", totalDamage)
 
 		CreatureObject(pPlayer):doAnimation("force_choke_1_particle_level_1")	
 		broadcastMessageWithName(pPlayer, message)
