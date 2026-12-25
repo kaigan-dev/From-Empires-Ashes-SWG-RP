@@ -1,10 +1,3 @@
---[[
-local CombatMgr1 = require("server.zone.borrie.BorCombat.h")
-local CombatMgr2 = require("zone.borrie.BorCombat.h")
-local CombatMgr3 = require("borrie.BorCombat.h")
-local CombatMgr4 = require("BorCombat.h")
---]]
-
 BorForce_Crush = {
 	name = "Force Crush",
 	animationName = "force_choke_1_particle_level_1",
@@ -131,11 +124,7 @@ function BorForce_Crush:performAbility(pPlayer, fpi)
 	
 	if(forceTotal > defenderTotal) then
 		message = message .. ". " .. targetName .. "is lifted off the ground and begins choking for " .. totalDamage .. " damage per turn!"
-	
-		local targetCreatureRef = CreatureObject(pTarget)
-		--BorCombat.ApplyWeaponlessAdjustedHealthDamage(targetCreatureRef, "KINETIC", totalDamage)
 		ApplyWeaponlessAdjustedHealthDamage(pTarget, "Kinetic", totalDamage)
-
 		CreatureObject(pPlayer):doAnimation("force_choke_1_particle_level_1")	
 		broadcastMessageWithName(pPlayer, message)
 	end

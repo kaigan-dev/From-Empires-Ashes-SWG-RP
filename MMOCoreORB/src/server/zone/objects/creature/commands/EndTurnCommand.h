@@ -123,6 +123,9 @@ public:
 		//Reset Deflection
 		targetCreature->setStoredInt("deflection_count", 0);
 
+		targetCreature->setStoredInt("LightningJumps", 0)
+		targetCreature->setStoredInt("LightningDamage", 0);
+
 		BorrieRPG::BroadcastMessage(targetCreature, "[[" + targetCreature->getFirstName() + " has ended their turn!]]");
 		BorCharacter::ApplyEndTurnStateDamages(targetCreature);
 

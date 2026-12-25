@@ -107,6 +107,7 @@ public:
 						BorCharacter::FillAllPools(targetCreature);
 						//BorCharacter::HandleDarksideFading(targetCreature);
 						targetCreature->setStoredInt("hero_point_used", 0);
+						targetCreature->setStoredInt("APRecoveryExhausted", 0);
 						creature->setStoredLong("last_rest", time + 20 * 60 * 60 * 1000); 
 					}
 					else {

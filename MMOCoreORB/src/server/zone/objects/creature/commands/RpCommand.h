@@ -38,6 +38,8 @@ public:
 
 		StringTokenizer args(arguments.toString());
 
+		
+
 		try {
 			String command, subCommand;
 			if (args.hasMoreTokens()) {
@@ -339,7 +341,19 @@ public:
 					//BorCharacter::InspectPlayer(creature, object->asCreatureObject());
 					BorCharacter::InspectPet(creature, pet->asCreatureObject());
 				}	
-			}			
+			} else if(command == "lightningchain") {
+				if(creature->getStoredInt("LightningJumps", 0) > 0) {
+					if(object != nullptr) {
+						if(object->isCreatureObject()) {
+							CreatureObject* targetCreature = object->asCreatureObject();
+							BorCombat::ApplyWeaponlessAdjustedHealthDamage(targetCreature, "Electricity", creature->gettStoredInt("LightningDamage"));
+						} else
+							creature->sendSystemMessage("You must target a creature for your Lightning chains.");
+					} else
+						creature->sendSystemMessage("You must target a creature for your Lightning chains.");
+				} else 
+					creature->sendSystemMessage("You do not have any Lightning chains available.");
+			}
 		} catch (Exception& e) {
 			creature->sendSystemMessage("Invalid arguments for RP command. Help: /rp help");
 			if(adminLevelCheck > 0) {

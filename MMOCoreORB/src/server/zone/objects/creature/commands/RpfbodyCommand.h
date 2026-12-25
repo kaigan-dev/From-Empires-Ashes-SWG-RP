@@ -7,6 +7,7 @@
 #define RPFBODYCOMMAND_H_
 
 #include "server/zone/borrie/BorUtil.h"
+#include <variant>
 
 class RpfbodyCommand : public QueueCommand {
 
@@ -20,15 +21,37 @@ public:
 		StringTokenizer args(arguments.toString());
 		int forcePointInput = -1;
 		String forcePointInputString;
+		String APRecovery;
 		if (args.hasMoreTokens()) {
-			args.getStringToken(forcePointInputString);
+			// args.getStringToken(forcePointInputString);  --Original logic was to only put the input into forcePointInputString
+
+			String incomingString;
+			args.getStringToken(incomingString);
+			String* sRef = incomingString;
+			bool isInt = std::holds_alternative<std::int>(sRef);
+
+			if(isInt == true) {
+				forcePointInputString = incomingString;
+				if (args.hasMoreTokens()) {
+					args.getStringToken(APRecovery);
+				}
+			} else {
+				APRecovery = incomingString;
+			}
 		}
-		if(forcePointInputString == "help") {
+
+		if(forcePointInputString == "help" || APRecovery == "help" ) {
 			BorUtil::CallScreenplayFunction(creature, "BorForce_" + forcePowerName, "showHelp");
 			return SUCCESS;
 		}
+		
 		forcePointInput = Integer::valueOf(forcePointInputString);
 		creature->setStoredInt("force_command_fpi", forcePointInput);
+
+		if(APRecovery == "recover") {
+			creature->setStoredInt("APRecovery", 1);
+		} else
+			creature->setStoredInt("APRecovery", 0);
 		
 		BorUtil::CallScreenplayFunction(creature, "BorForce_" + forcePowerName, "execute");
 	
