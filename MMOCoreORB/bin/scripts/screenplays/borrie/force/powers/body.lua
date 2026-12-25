@@ -79,9 +79,9 @@ function BorForce_Body:performAbility(pPlayer, fpi)
 		CreatureObject(pPlayer):playEffect(clientEffect, "")	
 
 		--Disabling automatic recovery. Retain for re-use or reference if needed. Cagnaith 4/13/26
-		if(CreatureObject(pPlayer):getStoredInt("APRecovery") == 1 and CreatureObject(pPlayer):getStoredInt("APRecoveryExhausted") == 0) then
+		if(SceneObject(pPlayer):getStoredInt("APRecovery") == 1 and SceneObject(pPlayer):getStoredInt("APRecoveryExhausted") == 0) then
 			CreatureObject(pPlayer):setHAM(3, math.min(CreatureObject(pPlayer):getHAM(3) + fpi, CreatureObject(pPlayer):getMaxHAM(3)))
-			CreatureObject(pPlayer):setStoredInt("APRecoveryExhausted", 1)
+			SceneObject(pPlayer):setStoredInt("APRecoveryExhausted", 1)
 		end
 	else 
 		message = message .. " Unfortunately, their focus is broken, and they fail to rejuvinate themselves."
