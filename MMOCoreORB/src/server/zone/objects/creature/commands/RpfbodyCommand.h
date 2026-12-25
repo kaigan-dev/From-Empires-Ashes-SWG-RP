@@ -7,7 +7,7 @@
 #define RPFBODYCOMMAND_H_
 
 #include "server/zone/borrie/BorUtil.h"
-#include <variant>
+//#include <variant>
 
 class RpfbodyCommand : public QueueCommand {
 
@@ -28,7 +28,8 @@ public:
 			String incomingString;
 			args.getStringToken(incomingString);
 			String* sRef = incomingString;
-			bool isInt = std::holds_alternative<std::int>(sRef);
+			//bool isInt = std::holds_alternative<std::int>(sRef);
+			bool isInt = std::isdigit(incomingString);
 
 			if(isInt == true) {
 				forcePointInputString = incomingString;
@@ -44,7 +45,7 @@ public:
 			BorUtil::CallScreenplayFunction(creature, "BorForce_" + forcePowerName, "showHelp");
 			return SUCCESS;
 		}
-		
+
 		forcePointInput = Integer::valueOf(forcePointInputString);
 		creature->setStoredInt("force_command_fpi", forcePointInput);
 
