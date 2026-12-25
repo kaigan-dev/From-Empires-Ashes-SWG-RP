@@ -118,8 +118,8 @@ function BorForce_ChainLightning:performAbility(pPlayer, fpi)
 	local targetName = CreatureObject(pTarget):getFirstName() 
 	
 	if(forceTotal >= dc) then
-		message = message .. ". They succesfully blast " .. targetName .. " and up to "  .. numTargets .. " other targets with lightning, dealing 1d8 + " .. fpi  .. " = " .. damageTotal .. " electric damage!"
-		ApplyWeaponlessAdjustedHealthDamage(pTarget, "Electricity", totalDamage)
+		message = message .. ". They succesfully blast " .. targetName .. " and up to "  .. numTargets .. " other targets with lightning, dealing 1d8 + " .. fpi  .. " = " .. damageTotal .. " electric damage (minus armor)!"
+		ApplyWeaponlessAdjustedHealthDamage(pTarget, "Electricity", damageTotal)
 		SceneObject(pPlayer):setStoredInt("LightningJumps", numTargets)
 		SceneObject(pPlayer):setStoredInt("LightningDamage", damageTotal)
 		CreatureObject(pPlayer):doAnimation("force_lightning_1_particle_level_3")	

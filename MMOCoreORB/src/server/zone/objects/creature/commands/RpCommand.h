@@ -347,6 +347,8 @@ public:
 						if(object->isCreatureObject()) {
 							CreatureObject* targetCreature = object->asCreatureObject();
 							BorCombat::ApplyWeaponlessAdjustedHealthDamage(targetCreature, "Electricity", creature->getStoredInt("LightningDamage"));
+							creature->setStoredInt("LightningJumps", creature->getStoredInt("LightningJumps") - 1);
+							BorrieRPG::BroadcastMessage(creature, creature->getFirstName() + " also hits " + targetCreature->getFirstName() + " for " + String::valueOf(creature->getStoredInt("LightningDamage")) + " electric damage (minus armor)!");
 						} else
 							creature->sendSystemMessage("You must target a creature for your Lightning chains.");
 					} else

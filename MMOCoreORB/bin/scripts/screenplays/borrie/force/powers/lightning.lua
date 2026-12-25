@@ -119,8 +119,8 @@ function BorForce_Lightning:performAbility(pPlayer, fpi)
 	local targetName = CreatureObject(pTarget):getFirstName() 
 	
 	if(forceTotal >= dc) then
-		message = message .. ". They succesfully blast " .. targetName .. " with lightning, dealing 1d8 + " .. fpi .. " = " .. damageTotal .. " electric damage!"
-		ApplyWeaponlessAdjustedHealthDamage(pTarget, "Electricity", totalDamage)
+		message = message .. ". They succesfully blast " .. targetName .. " with lightning, dealing 1d8 + " .. fpi .. " = " .. damageTotal .. " electric damage (minus armor)!"
+		ApplyWeaponlessAdjustedHealthDamage(pTarget, "Electricity", damageTotal)
 		CreatureObject(pPlayer):doAnimation("force_lightning_1_particle_level_3")	
 		broadcastMessageWithName(pPlayer, message)
 	end
