@@ -22,6 +22,7 @@ public:
 		int forcePointInput = -1;
 		String forcePointInputString;
 		String APRecovery;
+		creature->setStoredInt("APRecovery", 0);
 		if (args.hasMoreTokens()) {
 			args.getStringToken(forcePointInputString);
 

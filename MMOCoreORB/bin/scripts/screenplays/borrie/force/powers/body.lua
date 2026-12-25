@@ -85,6 +85,7 @@ function BorForce_Body:performAbility(pPlayer, fpi)
 			broadcastMessageWithName(pPlayer, "DEBUG: We have passed the IF statement and should be recovering AP.")
 			CreatureObject(pPlayer):setHAM(3, math.min(CreatureObject(pPlayer):getHAM(3) + fpi, CreatureObject(pPlayer):getMaxHAM(3)))
 			SceneObject(pPlayer):setStoredInt("APRecoveryExhausted", 1)
+			SceneObject(pPlayer):setStoredInt("APRecovery", 0)
 			message = message .. "They also recover ".. fpi .." action points!"
 		end
 	else 
