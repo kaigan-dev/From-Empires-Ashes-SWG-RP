@@ -77,12 +77,11 @@ function BorForce_Body:performAbility(pPlayer, fpi)
 	if(forceTotal >= 12) then
 		message = message .. " They rejuvinate themselves, healing physical ailments! "
 		CreatureObject(pPlayer):playEffect(clientEffect, "")	
-		local debugString = "DEBUG: APRecovery is set to " .. SceneObject(pPlayer):getStoredInt("APRecovery") .. " and RecoveryExhausted is set to " .. SceneObject(pPlayer):getStoredInt("APRecoveryExhausted")
-		broadcastMessageWithName(pPlayer, debugString)
+		--local debugString = "DEBUG: APRecovery is set to " .. SceneObject(pPlayer):getStoredInt("APRecovery") .. " and RecoveryExhausted is set to " .. SceneObject(pPlayer):getStoredInt("APRecoveryExhausted")
+		--broadcastMessageWithName(pPlayer, debugString)
 
-		--Disabling automatic recovery. Retain for re-use or reference if needed. Cagnaith 4/13/26
 		if(SceneObject(pPlayer):getStoredInt("APRecovery") == 1 and SceneObject(pPlayer):getStoredInt("APRecoveryExhausted") == 0) then
-			broadcastMessageWithName(pPlayer, "DEBUG: We have passed the IF statement and should be recovering AP.")
+			--broadcastMessageWithName(pPlayer, "DEBUG: We have passed the IF statement and should be recovering AP.")
 			CreatureObject(pPlayer):setHAM(3, math.min(CreatureObject(pPlayer):getHAM(3) + fpi, CreatureObject(pPlayer):getMaxHAM(3)))
 			SceneObject(pPlayer):setStoredInt("APRecoveryExhausted", 1)
 			SceneObject(pPlayer):setStoredInt("APRecovery", 0)
