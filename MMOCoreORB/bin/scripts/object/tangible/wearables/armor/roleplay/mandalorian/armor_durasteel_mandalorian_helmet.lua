@@ -30,8 +30,8 @@ object_tangible_wearables_armor_roleplay_mandalorian_armor_durasteel_mandalorian
 	heat = 1,
 	cold = 1,
 	acid = 1,
-	lightsaber = 4,
-	lightSaber = 4,
+	lightsaber = 0,
+	lightSaber = 0,
 	
 	rarity = "Rare",
 
