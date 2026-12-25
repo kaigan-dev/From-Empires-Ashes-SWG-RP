@@ -346,7 +346,7 @@ public:
 					if(object != nullptr) {
 						if(object->isCreatureObject()) {
 							CreatureObject* targetCreature = object->asCreatureObject();
-							BorCombat::ApplyWeaponlessAdjustedHealthDamage(targetCreature, "Electricity", creature->gettStoredInt("LightningDamage"));
+							BorCombat::ApplyWeaponlessAdjustedHealthDamage(targetCreature, "Electricity", creature->getStoredInt("LightningDamage"));
 						} else
 							creature->sendSystemMessage("You must target a creature for your Lightning chains.");
 					} else

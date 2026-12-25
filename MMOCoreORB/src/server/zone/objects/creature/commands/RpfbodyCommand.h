@@ -23,11 +23,12 @@ public:
 		String forcePointInputString;
 		String APRecovery;
 		if (args.hasMoreTokens()) {
-			// args.getStringToken(forcePointInputString);  --Original logic was to only put the input into forcePointInputString
+			args.getStringToken(forcePointInputString);
 
+			/*
 			String incomingString;
 			args.getStringToken(incomingString);
-			String* sRef = incomingString;
+			//String* sRef = incomingString;
 			//bool isInt = std::holds_alternative<std::int>(sRef);
 			bool isInt = std::isdigit(incomingString);
 
@@ -39,6 +40,7 @@ public:
 			} else {
 				APRecovery = incomingString;
 			}
+				*/
 		}
 
 		if(forcePointInputString == "help" || APRecovery == "help" ) {
@@ -46,13 +48,20 @@ public:
 			return SUCCESS;
 		}
 
-		forcePointInput = Integer::valueOf(forcePointInputString);
-		creature->setStoredInt("force_command_fpi", forcePointInput);
-
-		if(APRecovery == "recover") {
+		if(forcePointInputString == "recover") {
 			creature->setStoredInt("APRecovery", 1);
-		} else
-			creature->setStoredInt("APRecovery", 0);
+		} else {
+			forcePointInput = Integer::valueOf(forcePointInputString);
+			creature->setStoredInt("force_command_fpi", forcePointInput);
+		}
+
+		if (args.hasMoreTokens()) {
+			args.getStringToken(APRecovery);
+			if(APRecovery == "recover") {
+				creature->setStoredInt("APRecovery", 1);
+			} else
+				creature->setStoredInt("APRecovery", 0);
+		}
 		
 		BorUtil::CallScreenplayFunction(creature, "BorForce_" + forcePowerName, "execute");
 	
