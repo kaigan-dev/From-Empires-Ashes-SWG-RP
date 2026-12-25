@@ -342,7 +342,7 @@ public:
 					BorCharacter::InspectPet(creature, pet->asCreatureObject());
 				}	
 			} else if(command == "lightningchain") {
-				if(creature->getStoredInt("LightningJumps", 0) > 0) {
+				if(creature->getStoredInt("LightningJumps") > 0) {
 					if(object != nullptr) {
 						if(object->isCreatureObject()) {
 							CreatureObject* targetCreature = object->asCreatureObject();
