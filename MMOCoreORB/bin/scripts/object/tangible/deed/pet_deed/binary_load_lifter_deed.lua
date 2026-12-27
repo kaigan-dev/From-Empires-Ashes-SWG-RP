@@ -26,8 +26,8 @@ object_tangible_deed_pet_deed_binary_load_lifter_deed = object_tangible_deed_pet
 	canAttack4 = 0,
 	canAttack5 = 0,
 	--Apply at most ONE reaction stance.
-	canDodge = 1,
-	canBlock = 0,
+	canDodge = 0,
+	canBlock = 1,
 	canParry = 0,
 	petType = "droid",
 }
