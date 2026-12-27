@@ -1,0 +1,4 @@
+object_static_borrie_slab_slab_corellia_s01_4x4 = object_static_borrie_slab_shared_slab_corellia_s01_4x4:new {
+
+}
+ObjectTemplates:addTemplate(object_static_borrie_slab_slab_corellia_s01_4x4, "object/static/borrie/slab/slab_corellia_s01_4x4.iff")
