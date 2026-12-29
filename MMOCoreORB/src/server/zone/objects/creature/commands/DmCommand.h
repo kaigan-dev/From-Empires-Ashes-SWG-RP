@@ -789,7 +789,7 @@ public:
 
 									if(damageType == "Kinetic" || damageType == "Energy" || damageType == "Electricity" || damageType == "Stun" || damageType == "Heat" || damageType == "Cold" || damageType == "Acid" || damageType == "Lightsaber") {
 										BorCombat::ApplyWeaponlessAdjustedHealthDamage(object->asCreatureObject(), damageType, damage);
-										BorrieRPG::BroadcastMessage(creature, object->asCreatureObject()->getFirstName + " receives " + std::toString(damage) + " points of " + damageType + " damage!");
+										BorrieRPG::BroadcastMessage(creature, object->asCreatureObject()->getFirstName() + " receives " + std::to_string(damage) + " points of " + damageType + " damage!");
 									}
 									else
 										creature->sendSystemMessage("Either the paramters were not correct or a valid damage type was not provided. Types are: kinetic, energy, electricity, stun, heat, cold, acid, & lightsaber.");
