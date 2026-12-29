@@ -1701,7 +1701,7 @@ public:
             else if(defender->isProne() && !attackerWeapon->isMeleeWeapon()) {
                 postureModifier += 5;
             } 
-            else if(defender->isProne() && !tooClose && attackerWeapon->isMeleeWeapon()) {
+            else if((defender->isProne() OR defender->isKnockedDown()) && !tooClose && attackerWeapon->isMeleeWeapon()) {
                 postureModifier -= 5;
             } 
         }
