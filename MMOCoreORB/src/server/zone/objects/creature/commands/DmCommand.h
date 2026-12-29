@@ -13,6 +13,7 @@
 #include "server/zone/borrie/BorDev.h"
 #include "server/zone/borrie/BorIO.h"
 #include "server/zone/borrie/BorChat.h"
+#include "server/zone/borrie/BorCombat.h"
 
 class DmCommand : public QueueCommand {
 
@@ -768,29 +769,36 @@ public:
 									std::transform(damageType.begin(), damageType.end(), damageType.begin(), [](unsigned char c) { return std::tolower(c); });
 
 									if(damageType == 'kinetic')
-										damateType = 'Kinetic';
+										damageType = 'Kinetic';
 									if(damageType == 'energy')
-										damateType = 'Energy';
+										damageType = 'Energy';
 									if(damageType == 'electricity' || damageType == 'electric')
-										damateType = 'Electricity';
+										damageType = 'Electricity';
 									if(damageType == 'stun')
-										damateType = 'Stun';
+										damageType = 'Stun';
 									if(damageType == 'heat')
-										damateType = 'Heat';
+										damageType = 'Heat';
 									if(damageType == 'cold')
-										damateType = 'Cold';
+										damageType = 'Cold';
 									if(damageType == 'acid' || damageType == 'poison')
-										damateType = 'Acid';
+										damageType = 'Acid';
 									if(damageType == 'Lightsaber' || damageType == 'saber')
-										damateType = 'Lightsaber';
+										damageType = 'Lightsaber';
 
 									if(damageType == 'Kinetic' || damageType == 'Energy' || damageType == 'Electricity' || damageType == 'Stun' || damageType == 'Heat' || damageType == 'Cold' || damageType == 'Acid' || damageType == 'Lightsaber')
-										ApplyWeaponlessAdjustedHealthDamage(creature, damageType, damage);
+										BorCombat::ApplyWeaponlessAdjustedHealthDamage(creature, damageType, damage);
 								}
+								else
+									creature->sendSystemMessage("The applydamage command requires two parameters: damage amount and damage type. ie. /dm applydamage 5 kinetic");
 							}
-							
+							else
+								creature->sendSystemMessage("The applydamage command requires two parameters: damage amount and damage type. ie. /dm applydamage 5 kinetic");
 						}
+						else
+							creature->sendSystemMessage("You must have a creature targeted to apply damage to.");
 					}	
+					else
+							creature->sendSystemMessage("You must have a creature targeted to apply damage to.");
 				}
 			}
 			if (adminLevelCheck > 14) { // Full DM
