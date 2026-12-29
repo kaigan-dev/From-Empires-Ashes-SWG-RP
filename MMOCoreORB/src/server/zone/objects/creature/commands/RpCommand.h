@@ -355,6 +355,11 @@ public:
 						creature->sendSystemMessage("You must target a creature for your Lightning chains.");
 				} else 
 					creature->sendSystemMessage("You do not have any Lightning chains available.");
+			} else if(command == "hpcheck" || command == "heropointcheck") {
+				if(creature->getStoredInt("hero_point_used"))
+					creature->sendSystemMessage("You have already used your hero point since your last long rest.");
+				else
+					creature->sendSystemMessage("Your hero point is available.");	
 			}
 		} catch (Exception& e) {
 			creature->sendSystemMessage("Invalid arguments for RP command. Help: /rp help");
