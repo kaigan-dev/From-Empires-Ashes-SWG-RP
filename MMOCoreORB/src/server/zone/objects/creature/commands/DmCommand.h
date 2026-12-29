@@ -761,7 +761,7 @@ public:
 							if (args.hasMoreTokens()) {
 								int damage;
 								String damageType;
-								args.getStringToken(damage);
+								args.getIntToken(damage);
 
 								if (args.hasMoreTokens()) {
 									args.getStringToken(damageType);
