@@ -770,7 +770,7 @@ public:
 
 									std::transform(damageType.begin(), damageType.end(), damageType.begin(), [](unsigned char c) { return std::tolower(c); });
 
-									if(damageType == "kinetic")
+									if(damageType == "kinetic" || damageType == "physical")
 										damageType = "Kinetic";
 									if(damageType == "energy")
 										damageType = "Energy";
@@ -787,8 +787,10 @@ public:
 									if(damageType == "Lightsaber" || damageType == "saber")
 										damageType = "Lightsaber";
 
-									if(damageType == "Kinetic" || damageType == "Energy" || damageType == "Electricity" || damageType == "Stun" || damageType == "Heat" || damageType == "Cold" || damageType == "Acid" || damageType == "Lightsaber")
+									if(damageType == "Kinetic" || damageType == "Energy" || damageType == "Electricity" || damageType == "Stun" || damageType == "Heat" || damageType == "Cold" || damageType == "Acid" || damageType == "Lightsaber") {
 										BorCombat::ApplyWeaponlessAdjustedHealthDamage(object->asCreatureObject(), damageType, damage);
+										BorrieRPG::BroadcastMessage(creature, object->asCreatureObject()->getFirstName + " receives " + std::toString(damage) + " points of " + damageType + " damage!");
+									}
 									else
 										creature->sendSystemMessage("A valid damage type was not provided. Types are: kinetic, energy, electricity, stun, heat, cold, acid, & lightsaber.");
 								}
