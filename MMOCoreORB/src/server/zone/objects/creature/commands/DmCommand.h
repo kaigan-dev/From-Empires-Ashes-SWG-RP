@@ -770,7 +770,7 @@ public:
 
 									std::transform(damageType.begin(), damageType.end(), damageType.begin(), [](unsigned char c) { return std::tolower(c); });
 
-									if(damageType == "kinetic" || damageType == "physical")
+									if(damageType == "kinetic" || damageType == "physical" || damageType == "")
 										damageType = "Kinetic";
 									if(damageType == "energy")
 										damageType = "Energy";
