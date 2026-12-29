@@ -788,7 +788,9 @@ public:
 										damageType = "Lightsaber";
 
 									if(damageType == "Kinetic" || damageType == "Energy" || damageType == "Electricity" || damageType == "Stun" || damageType == "Heat" || damageType == "Cold" || damageType == "Acid" || damageType == "Lightsaber")
-										BorCombat::ApplyWeaponlessAdjustedHealthDamage(creature, damageType, damage);
+										BorCombat::ApplyWeaponlessAdjustedHealthDamage(object->asCreatureObject(), damageType, damage);
+									else
+										creature->sendSystemMessage("A valid damage type was not provided. Types are: kinetic, energy, electricity, stun, heat, cold, acid, & lightsaber.");
 								}
 								else
 									creature->sendSystemMessage("The applydamage command requires two parameters: damage amount and damage type. ie. /dm applydamage 5 kinetic");
