@@ -760,8 +760,10 @@ public:
 						if(object->isCreatureObject()) {
 							if (args.hasMoreTokens()) {
 								int damage;
+								String damageText;
 								String damageType;
-								args.getIntToken(damage);
+								args.getStringToken(damageText);
+								damage Integer::valueOf(damageText);
 
 								if (args.hasMoreTokens()) {
 									args.getStringToken(damageType);
