@@ -768,24 +768,24 @@ public:
 
 									std::transform(damageType.begin(), damageType.end(), damageType.begin(), [](unsigned char c) { return std::tolower(c); });
 
-									if(damageType == 'kinetic')
-										damageType = 'Kinetic';
-									if(damageType == 'energy')
-										damageType = 'Energy';
-									if(damageType == 'electricity' || damageType == 'electric')
-										damageType = 'Electricity';
-									if(damageType == 'stun')
-										damageType = 'Stun';
-									if(damageType == 'heat')
-										damageType = 'Heat';
-									if(damageType == 'cold')
-										damageType = 'Cold';
-									if(damageType == 'acid' || damageType == 'poison')
-										damageType = 'Acid';
-									if(damageType == 'Lightsaber' || damageType == 'saber')
-										damageType = 'Lightsaber';
+									if(damageType == "kinetic")
+										damageType = "Kinetic";
+									if(damageType == "energy")
+										damageType = "Energy";
+									if(damageType == "electricity" || damageType == "electric")
+										damageType = "Electricity";
+									if(damageType == "stun")
+										damageType = "Stun";
+									if(damageType == "heat")
+										damageType = "Heat";
+									if(damageType == "cold")
+										damageType = "Cold";
+									if(damageType == "acid" || damageType == "poison")
+										damageType = "Acid";
+									if(damageType == "Lightsaber" || damageType == "saber")
+										damageType = "Lightsaber";
 
-									if(damageType == 'Kinetic' || damageType == 'Energy' || damageType == 'Electricity' || damageType == 'Stun' || damageType == 'Heat' || damageType == 'Cold' || damageType == 'Acid' || damageType == 'Lightsaber')
+									if(damageType == "Kinetic" || damageType == "Energy" || damageType == "Electricity" || damageType == "Stun" || damageType == "Heat" || damageType == "Cold" || damageType == "Acid" || damageType == "Lightsaber")
 										BorCombat::ApplyWeaponlessAdjustedHealthDamage(creature, damageType, damage);
 								}
 								else
