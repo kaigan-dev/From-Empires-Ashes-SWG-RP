@@ -763,7 +763,7 @@ public:
 								String damageText;
 								String damageType;
 								args.getStringToken(damageText);
-								damage Integer::valueOf(damageText);
+								damage = Integer::valueOf(damageText);
 
 								if (args.hasMoreTokens()) {
 									args.getStringToken(damageType);
