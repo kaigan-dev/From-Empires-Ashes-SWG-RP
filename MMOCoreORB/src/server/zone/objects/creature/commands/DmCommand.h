@@ -754,7 +754,44 @@ public:
 					} else {
 						creature->sendSystemMessage("Invalid Target");
 					}	
-				} 
+				}  else if(command == "applydamage") {
+					if(object != nullptr) {
+						if(object->isCreatureObject()) {
+							if (args.hasMoreTokens()) {
+								int damage;
+								String damageType
+								args.getStringToken(damage);
+
+								if (args.hasMoreTokens()) {
+									args.getStringToken(damageType);
+
+									std::transform(damageType.begin(), damageType.end(), damageType.begin(), [](unsigned char c) { return std::tolower(c); });
+
+									if(damageType == 'kinetic')
+										damateType = 'Kinetic';
+									if(damageType == 'energy')
+										damateType = 'Energy';
+									if(damageType == 'electricity' || damageType == 'electric')
+										damateType = 'Electricity';
+									if(damageType == 'stun')
+										damateType = 'Stun';
+									if(damageType == 'heat')
+										damateType = 'Heat';
+									if(damageType == 'cold')
+										damateType = 'Cold';
+									if(damageType == 'acid' || damageType == 'poison')
+										damateType = 'Acid';
+									if(damageType == 'Lightsaber' || damageType == 'saber')
+										damateType = 'Lightsaber';
+
+									if(damageType == 'Kinetic' || damageType == 'Energy' || damageType == 'Electricity' || damageType == 'Stun' || damageType == 'Heat' || damageType == 'Cold' || damageType == 'Acid' || damageType == 'Lightsaber')
+										ApplyWeaponlessAdjustedHealthDamage(creature, damageType, damage);
+								}
+							}
+							
+						}
+					}	
+				}
 			}
 			if (adminLevelCheck > 14) { // Full DM
 				if (command == "setsecretdm") {
