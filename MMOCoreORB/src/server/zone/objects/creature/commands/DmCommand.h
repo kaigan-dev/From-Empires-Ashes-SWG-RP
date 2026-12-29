@@ -784,7 +784,7 @@ public:
 										damageType = "Cold";
 									if(damageType == "acid" || damageType == "poison")
 										damageType = "Acid";
-									if(damageType == "Lightsaber" || damageType == "saber")
+									if(damageType == "lightsaber" || damageType == "saber")
 										damageType = "Lightsaber";
 
 									if(damageType == "Kinetic" || damageType == "Energy" || damageType == "Electricity" || damageType == "Stun" || damageType == "Heat" || damageType == "Cold" || damageType == "Acid" || damageType == "Lightsaber") {
