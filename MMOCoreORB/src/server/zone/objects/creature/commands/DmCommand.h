@@ -792,7 +792,7 @@ public:
 										BorrieRPG::BroadcastMessage(creature, object->asCreatureObject()->getFirstName + " receives " + std::toString(damage) + " points of " + damageType + " damage!");
 									}
 									else
-										creature->sendSystemMessage("A valid damage type was not provided. Types are: kinetic, energy, electricity, stun, heat, cold, acid, & lightsaber.");
+										creature->sendSystemMessage("Either the paramters were not correct or a valid damage type was not provided. Types are: kinetic, energy, electricity, stun, heat, cold, acid, & lightsaber.");
 								}
 								else
 									creature->sendSystemMessage("The applydamage command requires two parameters: damage amount and damage type. ie. /dm applydamage 5 kinetic");
