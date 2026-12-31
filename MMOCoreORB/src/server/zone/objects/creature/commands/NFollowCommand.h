@@ -39,7 +39,7 @@ public:
 		bool hasOwnership = false;
 
 		if (targetObject != nullptr) {
-			if (targetObject->isCreatureObject() && !targetObject->isPlayerCreature())
+			if (targetObject->isCreatureObject() && !targetObject->isPlayerCreature() && !targetObject->isVehicleObject())
 				targetCreature = targetObject->asCreatureObject();
 			else {
 				creature->sendSystemMessage("Invalid target. Target must be an NPC creature you have ownership over.");
